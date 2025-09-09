@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Designing Subscriber Key Strategies",
+    "summary": "A practical deep dive for multi-source identity resolution in SFMC.",
+    "date": "2025-08-14",
+    "link": "posts/subscriber-keys.html"
+  },
+  {
+    "title": "Agentforce Unleashed",
+    "summary": "Early experiments using OpenAI's SDK in Salesforce personalization.",
+    "date": "2025-08-10",
+    "link": "posts/agentforce-poc.html"
+  },
+  {
+    "title": "Cracking Data Cloud Modeling",
+    "summary": "From profile unification to calculated insights — demystified.",
+    "date": "2025-08-05",
+    "link": "https://dev.to/journeytoflows/data-cloud-modeling"
+  }
+]
