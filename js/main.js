@@ -1,4 +1,4 @@
-fetch('posts.json') // or full GitHub raw URL
+fetch('https://raw.githubusercontent.com/chadmdaniels/journeytoflows/main/posts.json') // or full GitHub raw URL
   .then(response => response.json())
   .then(data => {
     const container = document.getElementById('blog-posts');

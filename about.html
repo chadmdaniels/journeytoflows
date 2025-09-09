@@ -5,6 +5,88 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>About - Journey to Flows</title>
   <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --text: #1a1a1a;
+      --header-bg: #1e1f26;
+      --accent: #ffda6a;
+    }
+    [data-theme="dark"] {
+      --bg: #0e1014;
+      --text: #e6e6e6;
+      --header-bg: #101216;
+      --accent: #ffe17d;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: var(--header-bg);
+      color: white;
+      padding: 1.5em 1em;
+      text-align: center;
+      position: relative;
+    }
+    nav a {
+      color: var(--accent);
+      margin: 0 1em;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .theme-toggle {
+      position: absolute;
+      top: 1em;
+      right: 1em;
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 1.2em;
+      cursor: pointer;
+    }
+    main {
+      padding: 2em 1em;
+      max-width: 800px;
+      margin: auto;
+    }
+    section {
+      background: var(--bg);
+      padding: 2em;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 1em;
+      background: var(--header-bg);
+      color: white;
+      font-size: 0.9em;
+    }
+  </style>
+  <script>
+    const toggleTheme = () => {
+      const current = document.documentElement.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    };
+    window.addEventListener('DOMContentLoaded', () => {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    });
+  </script>
 </head>
 <body>
   <header>
@@ -13,8 +95,8 @@
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
     </nav>
+    <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
   </header>
-
   <main>
     <section>
       <h2>Hi, I'm Chad 👋</h2>
@@ -22,7 +104,6 @@
       <p>Whether you’re just learning the ropes or scaling to enterprise personalization, this is your map for the journey to flows.</p>
     </section>
   </main>
-
   <footer>
     <p>© 2025 Journey to Flows</p>
   </footer>
