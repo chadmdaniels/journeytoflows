@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Building an Agentforce Proof of Concept: A Developer's Journey">
+  <title>Agentforce POC | Journey to Flows</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="../js/darkmode-toggle.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Journey to Flows</h1>
+    <p class="tagline">Helping SFMC practitioners make the switch from Journey Builder to Flows</p>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
+  </header>
+  <main>
+    <article class="post-card">
+      <h1>Building an Agentforce Proof of Concept: A Developer's Journey</h1>
+      <small>2025-08-10</small>
+      <hr style="margin: 1em 0; border: 0; border-top: 1px solid var(--text-muted);">
+      
+      <p class="lead">
+          Salesforce's Agentforce represents a paradigm shift in how we think about CRM automation. Instead of rigid workflows, we now have autonomous agents capable of reasoning and taking action. Here is how we built our first POC.
+      </p>
+
+      <h2>Introduction</h2>
+      <p>
+          The promise of Agentforce is to empower organizations with autonomous AI agents that can support employees and customers 24/7. Unlike traditional chatbots, these agents can understand context, reason through complex problems, and execute tasks across the Salesforce ecosystem.
+      </p>
+
+      <h2>The Architecture</h2>
+      <p>
+          Our Proof of Concept (POC) focused on a Service Agent scenario. We wanted an agent that could autonomously handle tier-1 support tickets without human intervention.
+      </p>
+      <ul>
+          <li><strong>Data Layer:</strong> Data Cloud providing a unified customer profile.</li>
+          <li><strong>Reasoning Engine:</strong> The Atlas Reasoning Engine orchestrating the decision-making process.</li>
+          <li><strong>Actions:</strong> Custom Apex actions exposed via the Metadata API tailored for ticket resolution.</li>
+      </ul>
+
+      <h2>Implementation Steps</h2>
+      
+      <h3>1. Defining the Topics</h3>
+      <p>
+          We started by defining the "Topics" our agent needed to understand. In Agentforce, topics act as guardrails and instruction sets. We configured topics for "Order Status," "Returns," and "Product Troubleshooting."
+      </p>
+
+      <h3>2. Configuring Actions</h3>
+      <pre><code class="language-java">
+// Example of an Apex Action exposed to Agentforce
+public class CheckOrderStatus {
+    @InvocableMethod(label='Check Order Status' description='Returns the current status of an order given an OrderNumber')
+    public static List<String> getStatus(List<String> orderNumbers) {
+        // Implementation logic here
+    }
+}
+      </code></pre>
+
+      <h3>3. Testing and Refinement</h3>
+      <p>
+          Using the Agent Builder, we simulated customer interactions. The key challenge was refining the natural language instructions to ensure the agent didn't hallucinate policies that didn't exist. We utilized the "Reasoning Trace" to debug the agent's thought process.
+      </p>
+
+      <h2>Results and Key Takeaways</h2>
+      <p>
+          The POC demonstrated a 40% reduction in time-to-resolution for standard queries. The ability for the agent to "plan" its actions—checking a status, then initiating a return, then sending an email—felt significantly more robust than traditional flow-based bots.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p>
+          Agentforce is still evolving, but the foundation is solid. For developers, the shift from writing procedural code to writing "instructions" and "capabilities" requires a new mindset, but the payoff in flexibility is immense.
+      </p>
+    </article>
+  </main>
+  <footer>
+    <p>© 2025 Journey to Flows | Built with 💙 by Chad</p>
+  </footer>
+</body>
+</html>

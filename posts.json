@@ -16,5 +16,23 @@
     "summary": "From profile unification to calculated insights — demystified.",
     "date": "2025-08-05",
     "link": "https://dev.to/journeytoflows/data-cloud-modeling"
+  },
+  {
+    "title": "Migrating from Journey Builder to Flows",
+    "summary": "A step-by-step guide on how to transition your existing journeys to the new Flow-based architecture.",
+    "date": "2025-09-01",
+    "link": "posts/migration-guide.html"
+  },
+  {
+    "title": "Optimizing AMpscript for Performance",
+    "summary": "Tips and tricks to make your AMpscript code run faster and more efficiently in high-volume sends.",
+    "date": "2025-09-10",
+    "link": "posts/ampscript-optimization.html"
+  },
+  {
+    "title": "The Future of SFMC: AI Integration",
+    "summary": "Exploring how AI is reshaping the landscape of marketing automation within Salesforce.",
+    "date": "2025-09-15",
+    "link": "posts/ai-integration.html"
   }
 ]

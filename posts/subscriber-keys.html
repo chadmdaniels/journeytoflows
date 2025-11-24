@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Designing Subscriber Key Strategies for SFMC">
+  <title>Subscriber Key Strategies | Journey to Flows</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <script src="../js/darkmode-toggle.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Journey to Flows</h1>
+    <p class="tagline">Helping SFMC practitioners make the switch from Journey Builder to Flows</p>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
+  </header>
+  <main>
+    <article class="post-card">
+      <h1>Designing Subscriber Key Strategies</h1>
+      <small>2025-08-14</small>
+      <hr style="margin: 1em 0; border: 0; border-top: 1px solid var(--text-muted);">
+      
+      <p class="lead">
+          In the world of Salesforce Marketing Cloud, the Subscriber Key is the linchpin of your data model. Getting it right is crucial for multi-source identity resolution.
+      </p>
+
+      <h2>The Problem with Email Address as Key</h2>
+      <p>
+          Many organizations start by using Email Address as their Subscriber Key. While simple, this approach falls apart when you have multiple customers sharing an email (e.g., families) or when a customer changes their email address.
+      </p>
+
+      <h2>Best Practices</h2>
+      <ul>
+          <li><strong>Use a GUID or CRM ID:</strong> Always prefer a persistent, unique identifier from your system of record (like Salesforce Contact ID).</li>
+          <li><strong>Consistency is King:</strong> Ensure all data sources (e-commerce, loyalty, POS) can map back to this single key.</li>
+          <li><strong>Plan for Migration:</strong> If you're already using Email Address, plan a migration strategy carefully to avoid losing subscriber history.</li>
+      </ul>
+
+      <h2>Conclusion</h2>
+      <p>
+          A robust Subscriber Key strategy is the foundation of a scalable Marketing Cloud implementation. Take the time to design it right from the start.
+      </p>
+    </article>
+  </main>
+  <footer>
+    <p>© 2025 Journey to Flows | Built with 💙 by Chad</p>
+  </footer>
+</body>
+</html>

@@ -3,121 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Journey to Flows - Helping SFMC practitioners make the switch from Journey Builder to Flows. Explore guides, breakdowns, and playbooks.">
   <title>Journey to Flows</title>
   <link rel="stylesheet" href="style.css"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-  <style>
-    :root {
-      --bg: #f4f7fa;
-      --bg-alt: #ffffff;
-      --text: #1a1a1a;
-      --text-muted: #555;
-      --header-bg: #1e1f26;
-      --accent: #ffda6a;
-    }
-    [data-theme="dark"] {
-      --bg: #0e1014;
-      --bg-alt: #1a1c20;
-      --text: #e6e6e6;
-      --text-muted: #aaa;
-      --header-bg: #101216;
-      --accent: #ffe17d;
-    }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      margin: 0;
-      padding: 0;
-      transition: background 0.3s, color 0.3s;
-    }
-    header {
-      background-color: var(--header-bg);
-      color: white;
-      padding: 1.5em 1em;
-      text-align: center;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-      position: relative;
-    }
-    .theme-toggle {
-      position: absolute;
-      top: 1em;
-      right: 1em;
-      background: none;
-      border: none;
-      color: var(--accent);
-      font-size: 1.2em;
-      cursor: pointer;
-    }
-    nav a {
-      color: var(--accent);
-      margin: 0 1em;
-      font-weight: 600;
-      text-decoration: none;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    h1 {
-      font-size: 2.5em;
-      margin-bottom: 0.2em;
-    }
-    .tagline {
-      font-size: 1.1em;
-      color: #bbb;
-    }
-    main {
-      padding: 2em 1em;
-      max-width: 960px;
-      margin: auto;
-    }
-    .post-card {
-      background: var(--bg-alt);
-      border-radius: 10px;
-      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
-      padding: 1.5em;
-      margin-bottom: 2em;
-      transition: transform 0.2s ease;
-    }
-    .post-card:hover {
-      transform: translateY(-5px);
-    }
-    footer {
-      background: var(--header-bg);
-      color: white;
-      text-align: center;
-      padding: 1em;
-      font-size: 0.9em;
-    }
-    .hero {
-      text-align: center;
-      padding: 3em 1em 1em;
-    }
-    .hero h2 {
-      font-size: 1.8em;
-      margin-bottom: 0.5em;
-    }
-    .hero p {
-      font-size: 1.1em;
-      color: var(--text-muted);
-    }
-  </style>
-  <script>
-    const toggleTheme = () => {
-      const current = document.documentElement.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    };
-    window.addEventListener('DOMContentLoaded', () => {
-      const saved = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
-    });
-  </script>
+  <script src="js/darkmode-toggle.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header>
@@ -134,19 +28,8 @@
       <h2>Welcome to your go-to hub for mastering Salesforce Marketing Cloud</h2>
       <p>Explore hands-on guides, opinionated breakdowns, and proven playbooks for scaling your customer journeys.</p>
     </section>
-    <section>
-      <div class="post-card">
-        <h3>🚀 Getting Started with Flow-Based Orchestration</h3>
-        <p>Learn why switching from Journey Builder to Flow-based campaigns is a game changer, and how to start smart.</p>
-      </div>
-      <div class="post-card">
-        <h3>🛠️ Debugging with the MCP Toolkit</h3>
-        <p>Break down how the custom-built MCP Debug Toolkit helps streamline personalization QA and event inspection.</p>
-      </div>
-      <div class="post-card">
-        <h3>🧠 Data Cloud Segments Demystified</h3>
-        <p>From fuzzy to deterministic matching — unlock Data Cloud segmentation strategy patterns that scale.</p>
-      </div>
+    <section id="blog-posts">
+      <!-- Blog posts will be loaded here dynamically -->
     </section>
   </main>
   <footer>
