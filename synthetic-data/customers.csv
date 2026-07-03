@@ -1,0 +1,501 @@
+IndividualId,FirstName,LastName,Email,City,State,Country,LoyaltyTier,CreatedDate,Persona,AnchorCategory,DriftCategory
+IND-100000,Leilani,Tanaka,leilani.tanaka0@example.com,Portland,OR,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Hiking,Running
+IND-100001,Mateo,Patel,mateo.patel1@example.com,Chattanooga,TN,US,Bronze,2025-08-22T12:00:00Z,window_shopper,Water Sports,Winter Sports
+IND-100002,Aria,Diallo,aria.diallo2@example.com,Boise,ID,US,Silver,2023-12-06T12:00:00Z,omni_consistent,Cycling,Running
+IND-100003,Ingrid,Costa,ingrid.costa3@example.com,Austin,TX,US,Gold,2025-03-26T12:00:00Z,omni_consistent,Running,Winter Sports
+IND-100004,Mason,Reyes,mason.reyes4@example.com,Boise,ID,US,Platinum,2023-12-18T12:00:00Z,loyal_drifter,Cycling,Water Sports
+IND-100005,Priya,Rossi,priya.rossi5@example.com,Missoula,MT,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Running,Camping
+IND-100006,Ingrid,Berg,ingrid.berg6@example.com,Asheville,NC,US,Platinum,2024-07-30T12:00:00Z,loyal_drifter,Winter Sports,Running
+IND-100007,Sofia,Haddad,sofia.haddad7@example.com,Portland,OR,US,Platinum,2024-04-13T12:00:00Z,lapsed_vip,Camping,Cycling
+IND-100008,Marcus,Fischer,marcus.fischer8@example.com,Portland,OR,US,Platinum,2026-03-02T12:00:00Z,loyal_drifter,Winter Sports,Hiking
+IND-100009,Jamal,Johnson,jamal.johnson9@example.com,Burlington,VT,US,Gold,2026-01-13T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100010,Isla,Brown,isla.brown10@example.com,Boulder,CO,US,Platinum,2023-07-14T12:00:00Z,lapsed_vip,Winter Sports,Camping
+IND-100011,Ethan,Larsen,ethan.larsen11@example.com,Burlington,VT,US,Bronze,2025-11-27T12:00:00Z,window_shopper,Camping,Water Sports
+IND-100012,Sofia,O'Connor,sofia.oconnor12@example.com,San Diego,CA,US,Platinum,2024-03-15T12:00:00Z,loyal_drifter,Winter Sports,Running
+IND-100013,Dmitri,Haddad,dmitri.haddad13@example.com,Seattle,WA,US,Gold,2025-04-12T12:00:00Z,discount_hunter,Hiking,Running
+IND-100014,Jamal,Patel,jamal.patel14@example.com,Denver,CO,US,Gold,2024-04-09T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100015,Elena,Chen,elena.chen15@example.com,Bend,OR,US,Bronze,2026-06-28T12:00:00Z,new_visitor,Winter Sports,Hiking
+IND-100016,Aria,Johnson,aria.johnson16@example.com,Bend,OR,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Camping,Winter Sports
+IND-100017,Diego,Ali,diego.ali17@example.com,Portland,OR,US,Platinum,2025-12-26T12:00:00Z,loyal_drifter,Cycling,Hiking
+IND-100018,Ethan,Dubois,ethan.dubois18@example.com,Minneapolis,MN,US,Gold,2023-08-22T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100019,Ingrid,Silva,ingrid.silva19@example.com,Salt Lake City,UT,US,Silver,2024-08-07T12:00:00Z,omni_consistent,Running,Water Sports
+IND-100020,Ravi,Ivanov,ravi.ivanov20@example.com,Minneapolis,MN,US,Gold,2024-11-23T12:00:00Z,loyal_drifter,Water Sports,Camping
+IND-100021,Diego,Patel,diego.patel21@example.com,Salt Lake City,UT,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Running,Water Sports
+IND-100022,Marcus,Nguyen,marcus.nguyen22@example.com,San Diego,CA,US,Platinum,2024-12-24T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100023,Andre,Patel,andre.patel23@example.com,Missoula,MT,US,Bronze,2025-04-16T12:00:00Z,window_shopper,Running,Cycling
+IND-100024,Kai,Novak,kai.novak24@example.com,Bend,OR,US,Platinum,2023-09-13T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100025,Dmitri,Okafor,dmitri.okafor25@example.com,Salt Lake City,UT,US,Silver,2025-12-28T12:00:00Z,discount_hunter,Camping,Cycling
+IND-100026,Ava,Garcia,ava.garcia26@example.com,Portland,OR,US,Gold,2024-11-30T12:00:00Z,omni_consistent,Camping,Running
+IND-100027,Jamal,Silva,jamal.silva27@example.com,Boulder,CO,US,Silver,2025-10-06T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100028,Ingrid,Mbeki,ingrid.mbeki28@example.com,Portland,OR,US,Silver,2024-05-08T12:00:00Z,discount_hunter,Cycling,Running
+IND-100029,Jamal,Kim,jamal.kim29@example.com,Chattanooga,TN,US,Platinum,2023-09-21T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100030,Harper,Haddad,harper.haddad30@example.com,Chattanooga,TN,US,Gold,2025-07-16T12:00:00Z,discount_hunter,Cycling,Running
+IND-100031,Ingrid,Novak,ingrid.novak31@example.com,Denver,CO,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Water Sports,Cycling
+IND-100032,Kai,Novak,kai.novak32@example.com,Minneapolis,MN,US,Platinum,2024-12-12T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100033,Liam,Kim,liam.kim33@example.com,Bend,OR,US,Platinum,2023-08-28T12:00:00Z,loyal_drifter,Winter Sports,Camping
+IND-100034,Mason,Martinez,mason.martinez34@example.com,Chattanooga,TN,US,Gold,2023-07-27T12:00:00Z,lapsed_vip,Water Sports,Running
+IND-100035,Kai,Ali,kai.ali35@example.com,Burlington,VT,US,Gold,2026-03-02T12:00:00Z,loyal_drifter,Winter Sports,Water Sports
+IND-100036,Kai,Nguyen,kai.nguyen36@example.com,Chattanooga,TN,US,Bronze,2024-07-26T12:00:00Z,window_shopper,Running,Cycling
+IND-100037,Nina,Garcia,nina.garcia37@example.com,Bend,OR,US,Bronze,2026-06-23T12:00:00Z,new_visitor,Hiking,Running
+IND-100038,Camille,Nguyen,camille.nguyen38@example.com,Burlington,VT,US,Bronze,2024-10-30T12:00:00Z,window_shopper,Water Sports,Camping
+IND-100039,Leilani,Okafor,leilani.okafor39@example.com,Asheville,NC,US,Platinum,2025-07-15T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100040,Camille,Haddad,camille.haddad40@example.com,Denver,CO,US,Platinum,2023-05-25T12:00:00Z,lapsed_vip,Cycling,Hiking
+IND-100041,Mason,Smith,mason.smith41@example.com,San Diego,CA,US,Platinum,2022-11-20T12:00:00Z,lapsed_vip,Running,Cycling
+IND-100042,Mateo,Reyes,mateo.reyes42@example.com,Boulder,CO,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100043,Tomas,Haddad,tomas.haddad43@example.com,Chattanooga,TN,US,Platinum,2025-02-21T12:00:00Z,loyal_drifter,Running,Hiking
+IND-100044,Mason,Ivanov,mason.ivanov44@example.com,Portland,OR,US,Silver,2024-02-20T12:00:00Z,omni_consistent,Water Sports,Camping
+IND-100045,Jamal,Garcia,jamal.garcia45@example.com,Bend,OR,US,Silver,2025-07-09T12:00:00Z,omni_consistent,Running,Water Sports
+IND-100046,Mateo,Rossi,mateo.rossi46@example.com,Asheville,NC,US,Gold,2025-02-14T12:00:00Z,omni_consistent,Hiking,Running
+IND-100047,Noah,Martinez,noah.martinez47@example.com,Boise,ID,US,Silver,2023-10-06T12:00:00Z,discount_hunter,Water Sports,Running
+IND-100048,Ava,Diallo,ava.diallo48@example.com,Burlington,VT,US,Platinum,2023-04-11T12:00:00Z,lapsed_vip,Cycling,Camping
+IND-100049,Ethan,Novak,ethan.novak49@example.com,Portland,OR,US,Gold,2024-09-09T12:00:00Z,loyal_drifter,Camping,Water Sports
+IND-100050,Nina,Kowalski,nina.kowalski50@example.com,Boulder,CO,US,Bronze,2023-09-19T12:00:00Z,window_shopper,Cycling,Winter Sports
+IND-100051,Dmitri,Silva,dmitri.silva51@example.com,San Diego,CA,US,Gold,2024-11-15T12:00:00Z,loyal_drifter,Camping,Hiking
+IND-100052,Tomas,Johnson,tomas.johnson52@example.com,Seattle,WA,US,Platinum,2025-01-22T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100053,Harper,Kim,harper.kim53@example.com,Denver,CO,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Running,Winter Sports
+IND-100054,Isla,Ivanov,isla.ivanov54@example.com,Portland,OR,US,Gold,2025-05-16T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100055,Ingrid,Berg,ingrid.berg55@example.com,Boise,ID,US,Gold,2024-07-07T12:00:00Z,discount_hunter,Running,Hiking
+IND-100056,Liam,Haddad,liam.haddad56@example.com,Minneapolis,MN,US,Bronze,2024-03-24T12:00:00Z,window_shopper,Cycling,Water Sports
+IND-100057,Ava,O'Connor,ava.oconnor57@example.com,Burlington,VT,US,Gold,2024-07-09T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100058,Lucas,Johnson,lucas.johnson58@example.com,Bend,OR,US,Bronze,2024-10-25T12:00:00Z,window_shopper,Running,Hiking
+IND-100059,Mason,Silva,mason.silva59@example.com,Minneapolis,MN,US,Bronze,2025-12-15T12:00:00Z,window_shopper,Camping,Water Sports
+IND-100060,Mateo,Fischer,mateo.fischer60@example.com,Salt Lake City,UT,US,Gold,2025-04-01T12:00:00Z,omni_consistent,Hiking,Winter Sports
+IND-100061,Mason,Kim,mason.kim61@example.com,Missoula,MT,US,Platinum,2025-10-25T12:00:00Z,loyal_drifter,Cycling,Water Sports
+IND-100062,Mason,Kowalski,mason.kowalski62@example.com,Bend,OR,US,Gold,2026-02-05T12:00:00Z,omni_consistent,Winter Sports,Hiking
+IND-100063,Owen,Ivanov,owen.ivanov63@example.com,Chattanooga,TN,US,Platinum,2025-02-04T12:00:00Z,loyal_drifter,Running,Camping
+IND-100064,Tomas,Tanaka,tomas.tanaka64@example.com,Portland,OR,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Camping,Water Sports
+IND-100065,Ingrid,Diallo,ingrid.diallo65@example.com,Chattanooga,TN,US,Platinum,2023-08-12T12:00:00Z,lapsed_vip,Water Sports,Winter Sports
+IND-100066,Mateo,Nguyen,mateo.nguyen66@example.com,Chattanooga,TN,US,Gold,2023-07-05T12:00:00Z,omni_consistent,Running,Camping
+IND-100067,Camille,Patel,camille.patel67@example.com,Seattle,WA,US,Gold,2024-04-11T12:00:00Z,lapsed_vip,Camping,Cycling
+IND-100068,Nina,Nguyen,nina.nguyen68@example.com,Burlington,VT,US,Silver,2024-06-11T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100069,Tomas,Novak,tomas.novak69@example.com,Bend,OR,US,Platinum,2025-09-27T12:00:00Z,loyal_drifter,Winter Sports,Running
+IND-100070,Ravi,Okafor,ravi.okafor70@example.com,Minneapolis,MN,US,Platinum,2025-02-06T12:00:00Z,loyal_drifter,Running,Water Sports
+IND-100071,Ava,Nakamura,ava.nakamura71@example.com,Asheville,NC,US,Gold,2025-07-08T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100072,Jamal,Brown,jamal.brown72@example.com,Bend,OR,US,Bronze,2025-11-10T12:00:00Z,window_shopper,Winter Sports,Camping
+IND-100073,Diego,Haddad,diego.haddad73@example.com,Missoula,MT,US,Bronze,2025-04-14T12:00:00Z,window_shopper,Hiking,Running
+IND-100074,Isla,Ivanov,isla.ivanov74@example.com,Bend,OR,US,Platinum,2022-11-24T12:00:00Z,lapsed_vip,Cycling,Camping
+IND-100075,Leilani,Okafor,leilani.okafor75@example.com,Asheville,NC,US,Bronze,2026-06-19T12:00:00Z,new_visitor,Winter Sports,Camping
+IND-100076,Freya,Nakamura,freya.nakamura76@example.com,Denver,CO,US,Platinum,2024-07-21T12:00:00Z,omni_consistent,Running,Camping
+IND-100077,Ava,Kowalski,ava.kowalski77@example.com,Asheville,NC,US,Bronze,2024-04-04T12:00:00Z,window_shopper,Cycling,Water Sports
+IND-100078,Camille,Smith,camille.smith78@example.com,Boulder,CO,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Hiking,Water Sports
+IND-100079,Isla,Ivanov,isla.ivanov79@example.com,Boise,ID,US,Platinum,2025-01-29T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100080,Elena,Weber,elena.weber80@example.com,Minneapolis,MN,US,Bronze,2026-06-28T12:00:00Z,new_visitor,Running,Water Sports
+IND-100081,Kai,Johnson,kai.johnson81@example.com,Chattanooga,TN,US,Platinum,2025-02-19T12:00:00Z,loyal_drifter,Winter Sports,Water Sports
+IND-100082,Priya,Costa,priya.costa82@example.com,Missoula,MT,US,Platinum,2024-03-14T12:00:00Z,lapsed_vip,Hiking,Water Sports
+IND-100083,Kai,Larsen,kai.larsen83@example.com,Asheville,NC,US,Platinum,2023-11-11T12:00:00Z,lapsed_vip,Camping,Cycling
+IND-100084,Liam,Costa,liam.costa84@example.com,Minneapolis,MN,US,Platinum,2024-09-19T12:00:00Z,lapsed_vip,Winter Sports,Hiking
+IND-100085,Aria,Tanaka,aria.tanaka85@example.com,San Diego,CA,US,Platinum,2023-06-28T12:00:00Z,lapsed_vip,Camping,Hiking
+IND-100086,Mateo,Mbeki,mateo.mbeki86@example.com,Seattle,WA,US,Gold,2023-10-21T12:00:00Z,omni_consistent,Hiking,Camping
+IND-100087,Owen,Silva,owen.silva87@example.com,Minneapolis,MN,US,Gold,2026-01-31T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100088,Camille,Haddad,camille.haddad88@example.com,Denver,CO,US,Silver,2024-05-17T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100089,Diego,Dubois,diego.dubois89@example.com,Austin,TX,US,Bronze,2024-03-13T12:00:00Z,discount_hunter,Camping,Winter Sports
+IND-100090,Diego,Ivanov,diego.ivanov90@example.com,Denver,CO,US,Silver,2024-03-23T12:00:00Z,discount_hunter,Water Sports,Running
+IND-100091,Ravi,O'Connor,ravi.oconnor91@example.com,Salt Lake City,UT,US,Bronze,2026-02-10T12:00:00Z,window_shopper,Running,Water Sports
+IND-100092,Mason,Kowalski,mason.kowalski92@example.com,Minneapolis,MN,US,Bronze,2025-10-20T12:00:00Z,window_shopper,Camping,Running
+IND-100093,Dmitri,Andersson,dmitri.andersson93@example.com,Boulder,CO,US,Bronze,2026-06-19T12:00:00Z,new_visitor,Water Sports,Camping
+IND-100094,Nina,Nakamura,nina.nakamura94@example.com,Denver,CO,US,Platinum,2025-05-03T12:00:00Z,omni_consistent,Running,Cycling
+IND-100095,Andre,Novak,andre.novak95@example.com,Portland,OR,US,Bronze,2025-04-29T12:00:00Z,window_shopper,Cycling,Running
+IND-100096,Liam,Silva,liam.silva96@example.com,San Diego,CA,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Water Sports,Cycling
+IND-100097,Aria,Haddad,aria.haddad97@example.com,Austin,TX,US,Gold,2025-11-02T12:00:00Z,loyal_drifter,Camping,Water Sports
+IND-100098,Nina,Johnson,nina.johnson98@example.com,Asheville,NC,US,Gold,2024-02-11T12:00:00Z,omni_consistent,Camping,Hiking
+IND-100099,Sofia,Haddad,sofia.haddad99@example.com,Boulder,CO,US,Gold,2024-06-07T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100100,Sofia,Nakamura,sofia.nakamura100@example.com,Boulder,CO,US,Silver,2023-08-19T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100101,Owen,Berg,owen.berg101@example.com,Austin,TX,US,Platinum,2024-08-02T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100102,Leilani,Berg,leilani.berg102@example.com,Bend,OR,US,Bronze,2023-07-16T12:00:00Z,window_shopper,Water Sports,Winter Sports
+IND-100103,Andre,Johnson,andre.johnson103@example.com,Burlington,VT,US,Platinum,2023-04-12T12:00:00Z,lapsed_vip,Running,Water Sports
+IND-100104,Owen,Mbeki,owen.mbeki104@example.com,Asheville,NC,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Hiking,Running
+IND-100105,Sofia,Smith,sofia.smith105@example.com,Boise,ID,US,Gold,2025-07-29T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100106,Diego,Kim,diego.kim106@example.com,Seattle,WA,US,Gold,2023-09-03T12:00:00Z,discount_hunter,Winter Sports,Water Sports
+IND-100107,Marcus,Mbeki,marcus.mbeki107@example.com,Missoula,MT,US,Gold,2024-07-08T12:00:00Z,omni_consistent,Camping,Running
+IND-100108,Noah,Rossi,noah.rossi108@example.com,Asheville,NC,US,Platinum,2023-11-09T12:00:00Z,omni_consistent,Running,Camping
+IND-100109,Priya,Haddad,priya.haddad109@example.com,Boise,ID,US,Silver,2024-08-17T12:00:00Z,omni_consistent,Winter Sports,Water Sports
+IND-100110,Mason,Patel,mason.patel110@example.com,Boulder,CO,US,Silver,2025-11-16T12:00:00Z,omni_consistent,Camping,Hiking
+IND-100111,Camille,Silva,camille.silva111@example.com,San Diego,CA,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Camping,Water Sports
+IND-100112,Liam,Ali,liam.ali112@example.com,Bend,OR,US,Gold,2023-08-07T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100113,Dmitri,Haddad,dmitri.haddad113@example.com,Denver,CO,US,Bronze,2026-06-23T12:00:00Z,new_visitor,Cycling,Water Sports
+IND-100114,Camille,Patel,camille.patel114@example.com,Seattle,WA,US,Gold,2025-08-31T12:00:00Z,omni_consistent,Camping,Running
+IND-100115,Diego,Fischer,diego.fischer115@example.com,Burlington,VT,US,Bronze,2023-08-31T12:00:00Z,window_shopper,Camping,Running
+IND-100116,Diego,Dubois,diego.dubois116@example.com,Burlington,VT,US,Silver,2025-08-04T12:00:00Z,discount_hunter,Running,Cycling
+IND-100117,Maya,Nguyen,maya.nguyen117@example.com,Asheville,NC,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Winter Sports,Camping
+IND-100118,Aria,Johnson,aria.johnson118@example.com,Boise,ID,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100119,Mason,Nguyen,mason.nguyen119@example.com,Seattle,WA,US,Silver,2023-07-14T12:00:00Z,omni_consistent,Water Sports,Running
+IND-100120,Camille,Reyes,camille.reyes120@example.com,Seattle,WA,US,Bronze,2024-08-02T12:00:00Z,window_shopper,Winter Sports,Water Sports
+IND-100121,Zoe,Silva,zoe.silva121@example.com,Boulder,CO,US,Bronze,2026-06-23T12:00:00Z,new_visitor,Cycling,Winter Sports
+IND-100122,Harper,Kim,harper.kim122@example.com,Portland,OR,US,Bronze,2024-03-17T12:00:00Z,window_shopper,Winter Sports,Hiking
+IND-100123,Maya,Mbeki,maya.mbeki123@example.com,Chattanooga,TN,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Winter Sports,Running
+IND-100124,Sofia,Nakamura,sofia.nakamura124@example.com,Boulder,CO,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100125,Marcus,Mbeki,marcus.mbeki125@example.com,Minneapolis,MN,US,Gold,2025-04-11T12:00:00Z,omni_consistent,Cycling,Winter Sports
+IND-100126,Priya,Diallo,priya.diallo126@example.com,Seattle,WA,US,Bronze,2024-04-23T12:00:00Z,window_shopper,Hiking,Water Sports
+IND-100127,Elena,Nguyen,elena.nguyen127@example.com,Asheville,NC,US,Bronze,2023-10-21T12:00:00Z,window_shopper,Water Sports,Running
+IND-100128,Zoe,Brown,zoe.brown128@example.com,Boulder,CO,US,Platinum,2023-09-25T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100129,Freya,Andersson,freya.andersson129@example.com,Salt Lake City,UT,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Cycling,Hiking
+IND-100130,Ingrid,Diallo,ingrid.diallo130@example.com,Boulder,CO,US,Bronze,2026-06-19T12:00:00Z,new_visitor,Water Sports,Camping
+IND-100131,Mateo,Fischer,mateo.fischer131@example.com,Seattle,WA,US,Bronze,2026-06-18T12:00:00Z,new_visitor,Running,Cycling
+IND-100132,Jamal,Novak,jamal.novak132@example.com,Burlington,VT,US,Platinum,2023-08-06T12:00:00Z,lapsed_vip,Hiking,Winter Sports
+IND-100133,Owen,Nguyen,owen.nguyen133@example.com,Burlington,VT,US,Silver,2025-10-18T12:00:00Z,omni_consistent,Water Sports,Camping
+IND-100134,Andre,Rossi,andre.rossi134@example.com,Salt Lake City,UT,US,Gold,2025-12-08T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100135,Ingrid,Weber,ingrid.weber135@example.com,Asheville,NC,US,Silver,2025-12-12T12:00:00Z,discount_hunter,Hiking,Winter Sports
+IND-100136,Camille,Tanaka,camille.tanaka136@example.com,Denver,CO,US,Bronze,2025-02-24T12:00:00Z,window_shopper,Hiking,Water Sports
+IND-100137,Elena,Martinez,elena.martinez137@example.com,San Diego,CA,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Water Sports,Winter Sports
+IND-100138,Harper,Smith,harper.smith138@example.com,Seattle,WA,US,Gold,2024-08-29T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100139,Ingrid,Dubois,ingrid.dubois139@example.com,Chattanooga,TN,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Running,Water Sports
+IND-100140,Tomas,Ali,tomas.ali140@example.com,Seattle,WA,US,Gold,2023-07-26T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100141,Jamal,Costa,jamal.costa141@example.com,Minneapolis,MN,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Water Sports,Hiking
+IND-100142,Chloe,Haddad,chloe.haddad142@example.com,Salt Lake City,UT,US,Silver,2024-02-28T12:00:00Z,discount_hunter,Winter Sports,Running
+IND-100143,Harper,Kowalski,harper.kowalski143@example.com,Portland,OR,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100144,Diego,Garcia,diego.garcia144@example.com,Salt Lake City,UT,US,Bronze,2024-05-05T12:00:00Z,window_shopper,Winter Sports,Hiking
+IND-100145,Diego,Nguyen,diego.nguyen145@example.com,Portland,OR,US,Bronze,2026-06-18T12:00:00Z,new_visitor,Cycling,Water Sports
+IND-100146,Ravi,Kowalski,ravi.kowalski146@example.com,Portland,OR,US,Gold,2025-08-21T12:00:00Z,omni_consistent,Camping,Running
+IND-100147,Aria,Costa,aria.costa147@example.com,San Diego,CA,US,Platinum,2023-11-23T12:00:00Z,lapsed_vip,Water Sports,Winter Sports
+IND-100148,Maya,Martinez,maya.martinez148@example.com,San Diego,CA,US,Silver,2023-08-02T12:00:00Z,discount_hunter,Camping,Cycling
+IND-100149,Sofia,Brown,sofia.brown149@example.com,Austin,TX,US,Gold,2025-06-02T12:00:00Z,loyal_drifter,Water Sports,Cycling
+IND-100150,Tomas,Diallo,tomas.diallo150@example.com,Denver,CO,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100151,Ingrid,Johnson,ingrid.johnson151@example.com,Salt Lake City,UT,US,Gold,2024-12-20T12:00:00Z,omni_consistent,Hiking,Camping
+IND-100152,Marcus,Andersson,marcus.andersson152@example.com,Seattle,WA,US,Silver,2025-01-09T12:00:00Z,discount_hunter,Winter Sports,Camping
+IND-100153,Chloe,Larsen,chloe.larsen153@example.com,Seattle,WA,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Camping,Cycling
+IND-100154,Elena,Patel,elena.patel154@example.com,Salt Lake City,UT,US,Platinum,2024-03-26T12:00:00Z,loyal_drifter,Winter Sports,Camping
+IND-100155,Mateo,Kowalski,mateo.kowalski155@example.com,Boulder,CO,US,Silver,2024-12-25T12:00:00Z,loyal_drifter,Water Sports,Hiking
+IND-100156,Aria,Nakamura,aria.nakamura156@example.com,San Diego,CA,US,Bronze,2024-11-11T12:00:00Z,window_shopper,Water Sports,Camping
+IND-100157,Kai,Fischer,kai.fischer157@example.com,Bend,OR,US,Gold,2024-01-15T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100158,Ravi,Ali,ravi.ali158@example.com,Austin,TX,US,Platinum,2024-07-22T12:00:00Z,omni_consistent,Running,Camping
+IND-100159,Maya,Diallo,maya.diallo159@example.com,Seattle,WA,US,Silver,2023-08-20T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100160,Maya,Tanaka,maya.tanaka160@example.com,Boulder,CO,US,Silver,2025-08-28T12:00:00Z,omni_consistent,Running,Hiking
+IND-100161,Kai,O'Connor,kai.oconnor161@example.com,Portland,OR,US,Platinum,2025-01-05T12:00:00Z,loyal_drifter,Cycling,Running
+IND-100162,Nina,Kim,nina.kim162@example.com,Portland,OR,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Hiking,Running
+IND-100163,Jamal,O'Connor,jamal.oconnor163@example.com,Chattanooga,TN,US,Silver,2023-08-03T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100164,Owen,Martinez,owen.martinez164@example.com,Bend,OR,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Running,Cycling
+IND-100165,Andre,Martinez,andre.martinez165@example.com,Missoula,MT,US,Gold,2025-07-16T12:00:00Z,discount_hunter,Winter Sports,Cycling
+IND-100166,Noah,Silva,noah.silva166@example.com,Minneapolis,MN,US,Gold,2025-11-05T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100167,Diego,Weber,diego.weber167@example.com,Missoula,MT,US,Bronze,2026-01-15T12:00:00Z,window_shopper,Running,Water Sports
+IND-100168,Elena,Dubois,elena.dubois168@example.com,Chattanooga,TN,US,Bronze,2026-06-28T12:00:00Z,new_visitor,Running,Hiking
+IND-100169,Lucas,Johnson,lucas.johnson169@example.com,Burlington,VT,US,Gold,2023-11-05T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100170,Ethan,Rossi,ethan.rossi170@example.com,Seattle,WA,US,Bronze,2026-06-28T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100171,Lucas,Larsen,lucas.larsen171@example.com,Burlington,VT,US,Silver,2026-01-26T12:00:00Z,discount_hunter,Camping,Water Sports
+IND-100172,Camille,Chen,camille.chen172@example.com,Boise,ID,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Winter Sports,Cycling
+IND-100173,Sofia,Chen,sofia.chen173@example.com,Burlington,VT,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Camping,Cycling
+IND-100174,Aria,Costa,aria.costa174@example.com,Asheville,NC,US,Platinum,2023-11-10T12:00:00Z,lapsed_vip,Running,Camping
+IND-100175,Elena,Smith,elena.smith175@example.com,Minneapolis,MN,US,Platinum,2023-12-16T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100176,Freya,Garcia,freya.garcia176@example.com,Boulder,CO,US,Platinum,2023-09-29T12:00:00Z,lapsed_vip,Running,Camping
+IND-100177,Andre,Ali,andre.ali177@example.com,Chattanooga,TN,US,Platinum,2025-11-26T12:00:00Z,omni_consistent,Winter Sports,Camping
+IND-100178,Mason,Nakamura,mason.nakamura178@example.com,San Diego,CA,US,Platinum,2025-09-05T12:00:00Z,omni_consistent,Running,Camping
+IND-100179,Jamal,Martinez,jamal.martinez179@example.com,Minneapolis,MN,US,Bronze,2026-06-23T12:00:00Z,new_visitor,Water Sports,Running
+IND-100180,Ravi,Nguyen,ravi.nguyen180@example.com,Minneapolis,MN,US,Bronze,2025-07-17T12:00:00Z,window_shopper,Water Sports,Hiking
+IND-100181,Freya,Larsen,freya.larsen181@example.com,Asheville,NC,US,Gold,2026-01-17T12:00:00Z,omni_consistent,Cycling,Winter Sports
+IND-100182,Mateo,Rossi,mateo.rossi182@example.com,Seattle,WA,US,Gold,2025-08-07T12:00:00Z,omni_consistent,Hiking,Running
+IND-100183,Andre,Nguyen,andre.nguyen183@example.com,Seattle,WA,US,Silver,2025-11-13T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100184,Sofia,Berg,sofia.berg184@example.com,Seattle,WA,US,Gold,2026-02-21T12:00:00Z,loyal_drifter,Hiking,Running
+IND-100185,Ava,Andersson,ava.andersson185@example.com,Salt Lake City,UT,US,Bronze,2025-12-23T12:00:00Z,window_shopper,Camping,Cycling
+IND-100186,Mateo,Rossi,mateo.rossi186@example.com,Salt Lake City,UT,US,Silver,2024-11-04T12:00:00Z,discount_hunter,Winter Sports,Water Sports
+IND-100187,Owen,Haddad,owen.haddad187@example.com,Burlington,VT,US,Gold,2023-12-19T12:00:00Z,omni_consistent,Hiking,Winter Sports
+IND-100188,Lucas,Larsen,lucas.larsen188@example.com,Boise,ID,US,Bronze,2023-08-03T12:00:00Z,window_shopper,Running,Cycling
+IND-100189,Isla,O'Connor,isla.oconnor189@example.com,Boulder,CO,US,Platinum,2024-03-09T12:00:00Z,loyal_drifter,Cycling,Winter Sports
+IND-100190,Harper,Haddad,harper.haddad190@example.com,Asheville,NC,US,Silver,2025-07-18T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100191,Dmitri,Rossi,dmitri.rossi191@example.com,Burlington,VT,US,Platinum,2024-01-03T12:00:00Z,loyal_drifter,Hiking,Water Sports
+IND-100192,Camille,Fischer,camille.fischer192@example.com,Denver,CO,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Cycling,Water Sports
+IND-100193,Noah,Johnson,noah.johnson193@example.com,Boulder,CO,US,Gold,2024-05-14T12:00:00Z,discount_hunter,Water Sports,Winter Sports
+IND-100194,Kai,Novak,kai.novak194@example.com,Boulder,CO,US,Platinum,2024-12-13T12:00:00Z,loyal_drifter,Hiking,Camping
+IND-100195,Noah,Ali,noah.ali195@example.com,Seattle,WA,US,Bronze,2023-08-08T12:00:00Z,window_shopper,Hiking,Camping
+IND-100196,Elena,Reyes,elena.reyes196@example.com,Austin,TX,US,Bronze,2023-08-25T12:00:00Z,window_shopper,Cycling,Water Sports
+IND-100197,Mason,Ali,mason.ali197@example.com,Chattanooga,TN,US,Bronze,2024-02-19T12:00:00Z,window_shopper,Camping,Cycling
+IND-100198,Aria,Reyes,aria.reyes198@example.com,San Diego,CA,US,Gold,2025-02-23T12:00:00Z,omni_consistent,Running,Water Sports
+IND-100199,Jamal,Fischer,jamal.fischer199@example.com,Austin,TX,US,Gold,2026-01-09T12:00:00Z,omni_consistent,Hiking,Camping
+IND-100200,Kai,Brown,kai.brown200@example.com,Seattle,WA,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Hiking,Camping
+IND-100201,Dmitri,Garcia,dmitri.garcia201@example.com,Asheville,NC,US,Silver,2023-12-01T12:00:00Z,discount_hunter,Running,Water Sports
+IND-100202,Tomas,Diallo,tomas.diallo202@example.com,Boulder,CO,US,Gold,2025-03-16T12:00:00Z,omni_consistent,Water Sports,Cycling
+IND-100203,Priya,Martinez,priya.martinez203@example.com,Boulder,CO,US,Gold,2024-01-02T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100204,Zoe,Dubois,zoe.dubois204@example.com,Chattanooga,TN,US,Platinum,2023-08-21T12:00:00Z,loyal_drifter,Camping,Running
+IND-100205,Harper,Chen,harper.chen205@example.com,Burlington,VT,US,Platinum,2024-06-12T12:00:00Z,lapsed_vip,Hiking,Cycling
+IND-100206,Lucas,Patel,lucas.patel206@example.com,San Diego,CA,US,Bronze,2025-07-03T12:00:00Z,window_shopper,Water Sports,Hiking
+IND-100207,Owen,Okafor,owen.okafor207@example.com,Denver,CO,US,Gold,2023-11-02T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100208,Sofia,Novak,sofia.novak208@example.com,Seattle,WA,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Hiking,Running
+IND-100209,Liam,Haddad,liam.haddad209@example.com,Denver,CO,US,Platinum,2023-07-08T12:00:00Z,lapsed_vip,Hiking,Cycling
+IND-100210,Ava,Rossi,ava.rossi210@example.com,Denver,CO,US,Gold,2025-01-15T12:00:00Z,loyal_drifter,Camping,Running
+IND-100211,Nina,Smith,nina.smith211@example.com,Portland,OR,US,Gold,2024-12-23T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100212,Ethan,Brown,ethan.brown212@example.com,Denver,CO,US,Platinum,2024-06-18T12:00:00Z,omni_consistent,Running,Cycling
+IND-100213,Zoe,Chen,zoe.chen213@example.com,Minneapolis,MN,US,Gold,2024-12-08T12:00:00Z,discount_hunter,Camping,Water Sports
+IND-100214,Nina,Berg,nina.berg214@example.com,Boise,ID,US,Platinum,2025-04-12T12:00:00Z,loyal_drifter,Winter Sports,Camping
+IND-100215,Tomas,Weber,tomas.weber215@example.com,San Diego,CA,US,Bronze,2024-10-04T12:00:00Z,window_shopper,Running,Water Sports
+IND-100216,Nina,Smith,nina.smith216@example.com,Portland,OR,US,Platinum,2023-07-30T12:00:00Z,loyal_drifter,Camping,Running
+IND-100217,Liam,Nakamura,liam.nakamura217@example.com,Burlington,VT,US,Silver,2025-04-21T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100218,Nina,Haddad,nina.haddad218@example.com,Seattle,WA,US,Silver,2025-09-29T12:00:00Z,omni_consistent,Water Sports,Cycling
+IND-100219,Leilani,Chen,leilani.chen219@example.com,Minneapolis,MN,US,Gold,2024-04-07T12:00:00Z,loyal_drifter,Running,Cycling
+IND-100220,Leilani,Nakamura,leilani.nakamura220@example.com,Portland,OR,US,Platinum,2026-01-24T12:00:00Z,loyal_drifter,Cycling,Winter Sports
+IND-100221,Jamal,Dubois,jamal.dubois221@example.com,Boise,ID,US,Silver,2024-08-03T12:00:00Z,discount_hunter,Running,Cycling
+IND-100222,Diego,Brown,diego.brown222@example.com,Bend,OR,US,Platinum,2024-05-23T12:00:00Z,lapsed_vip,Camping,Cycling
+IND-100223,Isla,Rossi,isla.rossi223@example.com,San Diego,CA,US,Platinum,2023-02-04T12:00:00Z,lapsed_vip,Camping,Hiking
+IND-100224,Priya,Weber,priya.weber224@example.com,Minneapolis,MN,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Winter Sports,Hiking
+IND-100225,Elena,Garcia,elena.garcia225@example.com,Portland,OR,US,Silver,2025-07-18T12:00:00Z,discount_hunter,Water Sports,Camping
+IND-100226,Zoe,Berg,zoe.berg226@example.com,Portland,OR,US,Bronze,2025-05-14T12:00:00Z,window_shopper,Water Sports,Cycling
+IND-100227,Liam,Okafor,liam.okafor227@example.com,Missoula,MT,US,Platinum,2025-10-24T12:00:00Z,loyal_drifter,Winter Sports,Cycling
+IND-100228,Kai,Nakamura,kai.nakamura228@example.com,Missoula,MT,US,Gold,2024-11-25T12:00:00Z,loyal_drifter,Camping,Water Sports
+IND-100229,Priya,O'Connor,priya.oconnor229@example.com,Salt Lake City,UT,US,Gold,2024-11-08T12:00:00Z,loyal_drifter,Water Sports,Winter Sports
+IND-100230,Priya,Novak,priya.novak230@example.com,Minneapolis,MN,US,Bronze,2025-03-08T12:00:00Z,window_shopper,Hiking,Camping
+IND-100231,Camille,Okafor,camille.okafor231@example.com,Salt Lake City,UT,US,Silver,2024-01-27T12:00:00Z,discount_hunter,Camping,Hiking
+IND-100232,Maya,Okafor,maya.okafor232@example.com,San Diego,CA,US,Gold,2025-04-01T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100233,Lucas,Nakamura,lucas.nakamura233@example.com,Seattle,WA,US,Bronze,2023-08-06T12:00:00Z,window_shopper,Water Sports,Hiking
+IND-100234,Andre,O'Connor,andre.oconnor234@example.com,Missoula,MT,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Winter Sports,Running
+IND-100235,Maya,O'Connor,maya.oconnor235@example.com,Bend,OR,US,Platinum,2023-02-28T12:00:00Z,lapsed_vip,Water Sports,Winter Sports
+IND-100236,Ingrid,Johnson,ingrid.johnson236@example.com,Seattle,WA,US,Bronze,2025-09-15T12:00:00Z,window_shopper,Running,Cycling
+IND-100237,Noah,Okafor,noah.okafor237@example.com,Missoula,MT,US,Platinum,2024-07-30T12:00:00Z,omni_consistent,Hiking,Cycling
+IND-100238,Noah,Johnson,noah.johnson238@example.com,Boulder,CO,US,Silver,2024-08-17T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100239,Priya,Nakamura,priya.nakamura239@example.com,Portland,OR,US,Gold,2024-03-02T12:00:00Z,omni_consistent,Winter Sports,Water Sports
+IND-100240,Leilani,Kim,leilani.kim240@example.com,Austin,TX,US,Gold,2025-12-12T12:00:00Z,omni_consistent,Camping,Running
+IND-100241,Mateo,Novak,mateo.novak241@example.com,Austin,TX,US,Platinum,2023-08-02T12:00:00Z,lapsed_vip,Hiking,Cycling
+IND-100242,Marcus,Dubois,marcus.dubois242@example.com,Boulder,CO,US,Silver,2026-02-22T12:00:00Z,discount_hunter,Winter Sports,Water Sports
+IND-100243,Jamal,Kim,jamal.kim243@example.com,Minneapolis,MN,US,Platinum,2024-05-08T12:00:00Z,lapsed_vip,Hiking,Cycling
+IND-100244,Jamal,Nguyen,jamal.nguyen244@example.com,Chattanooga,TN,US,Bronze,2026-02-04T12:00:00Z,window_shopper,Hiking,Running
+IND-100245,Dmitri,Weber,dmitri.weber245@example.com,Denver,CO,US,Platinum,2023-12-12T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100246,Ingrid,Patel,ingrid.patel246@example.com,Bend,OR,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Winter Sports,Running
+IND-100247,Maya,Novak,maya.novak247@example.com,Bend,OR,US,Gold,2026-01-20T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100248,Dmitri,Costa,dmitri.costa248@example.com,Chattanooga,TN,US,Gold,2024-11-29T12:00:00Z,discount_hunter,Water Sports,Winter Sports
+IND-100249,Kai,Nguyen,kai.nguyen249@example.com,Boise,ID,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Camping,Running
+IND-100250,Nina,Mbeki,nina.mbeki250@example.com,Portland,OR,US,Platinum,2025-06-22T12:00:00Z,loyal_drifter,Running,Water Sports
+IND-100251,Zoe,Larsen,zoe.larsen251@example.com,Asheville,NC,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Camping,Cycling
+IND-100252,Elena,Mbeki,elena.mbeki252@example.com,Seattle,WA,US,Bronze,2024-09-05T12:00:00Z,window_shopper,Hiking,Cycling
+IND-100253,Chloe,Chen,chloe.chen253@example.com,Seattle,WA,US,Platinum,2025-11-13T12:00:00Z,loyal_drifter,Winter Sports,Running
+IND-100254,Freya,Smith,freya.smith254@example.com,Boise,ID,US,Bronze,2024-01-03T12:00:00Z,window_shopper,Hiking,Camping
+IND-100255,Mason,Mbeki,mason.mbeki255@example.com,Denver,CO,US,Platinum,2023-04-21T12:00:00Z,lapsed_vip,Water Sports,Camping
+IND-100256,Sofia,Nguyen,sofia.nguyen256@example.com,San Diego,CA,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Camping,Hiking
+IND-100257,Jamal,Ivanov,jamal.ivanov257@example.com,Denver,CO,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Hiking,Cycling
+IND-100258,Sofia,Berg,sofia.berg258@example.com,Minneapolis,MN,US,Bronze,2026-06-28T12:00:00Z,new_visitor,Winter Sports,Hiking
+IND-100259,Chloe,Ivanov,chloe.ivanov259@example.com,Boise,ID,US,Gold,2023-09-12T12:00:00Z,discount_hunter,Cycling,Winter Sports
+IND-100260,Liam,Kim,liam.kim260@example.com,Salt Lake City,UT,US,Gold,2023-12-28T12:00:00Z,loyal_drifter,Camping,Winter Sports
+IND-100261,Diego,Dubois,diego.dubois261@example.com,Asheville,NC,US,Gold,2025-04-19T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100262,Ethan,Novak,ethan.novak262@example.com,Minneapolis,MN,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Camping,Winter Sports
+IND-100263,Mateo,Ali,mateo.ali263@example.com,Denver,CO,US,Bronze,2025-11-15T12:00:00Z,window_shopper,Water Sports,Hiking
+IND-100264,Camille,Johnson,camille.johnson264@example.com,Seattle,WA,US,Bronze,2026-01-18T12:00:00Z,window_shopper,Water Sports,Running
+IND-100265,Ava,Reyes,ava.reyes265@example.com,Boulder,CO,US,Bronze,2023-10-27T12:00:00Z,window_shopper,Hiking,Water Sports
+IND-100266,Noah,Martinez,noah.martinez266@example.com,Austin,TX,US,Gold,2025-02-18T12:00:00Z,omni_consistent,Water Sports,Camping
+IND-100267,Aria,Patel,aria.patel267@example.com,San Diego,CA,US,Bronze,2024-06-22T12:00:00Z,window_shopper,Winter Sports,Water Sports
+IND-100268,Priya,Brown,priya.brown268@example.com,San Diego,CA,US,Silver,2023-07-29T12:00:00Z,discount_hunter,Water Sports,Camping
+IND-100269,Liam,Haddad,liam.haddad269@example.com,Boulder,CO,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Cycling,Running
+IND-100270,Kai,Diallo,kai.diallo270@example.com,Seattle,WA,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Running,Camping
+IND-100271,Harper,Ali,harper.ali271@example.com,Seattle,WA,US,Platinum,2024-07-15T12:00:00Z,lapsed_vip,Cycling,Running
+IND-100272,Diego,Diallo,diego.diallo272@example.com,Minneapolis,MN,US,Platinum,2023-12-12T12:00:00Z,omni_consistent,Winter Sports,Camping
+IND-100273,Maya,Diallo,maya.diallo273@example.com,Minneapolis,MN,US,Platinum,2024-02-01T12:00:00Z,loyal_drifter,Hiking,Cycling
+IND-100274,Chloe,Larsen,chloe.larsen274@example.com,Salt Lake City,UT,US,Gold,2024-01-28T12:00:00Z,omni_consistent,Cycling,Winter Sports
+IND-100275,Ingrid,Okafor,ingrid.okafor275@example.com,Seattle,WA,US,Platinum,2025-02-24T12:00:00Z,loyal_drifter,Cycling,Camping
+IND-100276,Lucas,Rossi,lucas.rossi276@example.com,Asheville,NC,US,Silver,2024-04-08T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100277,Jamal,Rossi,jamal.rossi277@example.com,Austin,TX,US,Gold,2024-05-11T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100278,Ravi,Johnson,ravi.johnson278@example.com,Portland,OR,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Camping,Winter Sports
+IND-100279,Lucas,Reyes,lucas.reyes279@example.com,Boise,ID,US,Gold,2024-06-01T12:00:00Z,discount_hunter,Water Sports,Running
+IND-100280,Lucas,Costa,lucas.costa280@example.com,Boulder,CO,US,Platinum,2024-06-12T12:00:00Z,lapsed_vip,Running,Camping
+IND-100281,Aria,Garcia,aria.garcia281@example.com,Asheville,NC,US,Silver,2023-09-28T12:00:00Z,discount_hunter,Camping,Winter Sports
+IND-100282,Isla,Weber,isla.weber282@example.com,Chattanooga,TN,US,Bronze,2026-06-18T12:00:00Z,new_visitor,Winter Sports,Camping
+IND-100283,Jamal,Fischer,jamal.fischer283@example.com,Portland,OR,US,Gold,2023-11-18T12:00:00Z,omni_consistent,Running,Cycling
+IND-100284,Noah,Mbeki,noah.mbeki284@example.com,Austin,TX,US,Platinum,2023-09-11T12:00:00Z,loyal_drifter,Hiking,Cycling
+IND-100285,Nina,Okafor,nina.okafor285@example.com,Minneapolis,MN,US,Platinum,2023-07-21T12:00:00Z,loyal_drifter,Running,Water Sports
+IND-100286,Andre,Fischer,andre.fischer286@example.com,Boulder,CO,US,Gold,2025-08-07T12:00:00Z,omni_consistent,Hiking,Running
+IND-100287,Mason,Rossi,mason.rossi287@example.com,Boise,ID,US,Gold,2024-03-04T12:00:00Z,omni_consistent,Hiking,Winter Sports
+IND-100288,Elena,Dubois,elena.dubois288@example.com,Minneapolis,MN,US,Platinum,2023-11-01T12:00:00Z,lapsed_vip,Winter Sports,Running
+IND-100289,Noah,Silva,noah.silva289@example.com,Denver,CO,US,Bronze,2025-10-20T12:00:00Z,window_shopper,Water Sports,Camping
+IND-100290,Andre,Chen,andre.chen290@example.com,Austin,TX,US,Silver,2024-01-01T12:00:00Z,discount_hunter,Winter Sports,Hiking
+IND-100291,Owen,Larsen,owen.larsen291@example.com,Asheville,NC,US,Bronze,2024-05-04T12:00:00Z,window_shopper,Running,Camping
+IND-100292,Freya,Dubois,freya.dubois292@example.com,Bend,OR,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Water Sports,Cycling
+IND-100293,Chloe,Haddad,chloe.haddad293@example.com,Seattle,WA,US,Bronze,2025-02-14T12:00:00Z,window_shopper,Camping,Running
+IND-100294,Priya,Okafor,priya.okafor294@example.com,Bend,OR,US,Platinum,2025-03-10T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100295,Marcus,Dubois,marcus.dubois295@example.com,San Diego,CA,US,Platinum,2026-01-05T12:00:00Z,loyal_drifter,Running,Hiking
+IND-100296,Chloe,Chen,chloe.chen296@example.com,Portland,OR,US,Platinum,2024-04-11T12:00:00Z,loyal_drifter,Cycling,Running
+IND-100297,Liam,Mbeki,liam.mbeki297@example.com,Salt Lake City,UT,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Hiking,Camping
+IND-100298,Ingrid,Weber,ingrid.weber298@example.com,Boise,ID,US,Silver,2023-11-03T12:00:00Z,omni_consistent,Camping,Running
+IND-100299,Owen,Rossi,owen.rossi299@example.com,Portland,OR,US,Platinum,2023-03-19T12:00:00Z,lapsed_vip,Cycling,Camping
+IND-100300,Harper,Smith,harper.smith300@example.com,Minneapolis,MN,US,Bronze,2024-03-08T12:00:00Z,window_shopper,Camping,Running
+IND-100301,Sofia,Rossi,sofia.rossi301@example.com,Bend,OR,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Running,Cycling
+IND-100302,Lucas,Martinez,lucas.martinez302@example.com,Austin,TX,US,Gold,2025-05-15T12:00:00Z,omni_consistent,Cycling,Winter Sports
+IND-100303,Andre,Okafor,andre.okafor303@example.com,Minneapolis,MN,US,Gold,2024-04-04T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100304,Isla,O'Connor,isla.oconnor304@example.com,Missoula,MT,US,Gold,2024-04-01T12:00:00Z,omni_consistent,Cycling,Running
+IND-100305,Liam,Haddad,liam.haddad305@example.com,Chattanooga,TN,US,Silver,2023-11-26T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100306,Liam,Nguyen,liam.nguyen306@example.com,Missoula,MT,US,Gold,2025-10-13T12:00:00Z,omni_consistent,Water Sports,Camping
+IND-100307,Ingrid,Reyes,ingrid.reyes307@example.com,Seattle,WA,US,Bronze,2025-01-12T12:00:00Z,window_shopper,Cycling,Winter Sports
+IND-100308,Zoe,Martinez,zoe.martinez308@example.com,Boise,ID,US,Platinum,2023-08-07T12:00:00Z,lapsed_vip,Cycling,Water Sports
+IND-100309,Ava,Larsen,ava.larsen309@example.com,Chattanooga,TN,US,Bronze,2023-11-15T12:00:00Z,window_shopper,Camping,Winter Sports
+IND-100310,Diego,Okafor,diego.okafor310@example.com,Minneapolis,MN,US,Silver,2023-07-11T12:00:00Z,discount_hunter,Running,Water Sports
+IND-100311,Marcus,Chen,marcus.chen311@example.com,Missoula,MT,US,Bronze,2026-02-11T12:00:00Z,window_shopper,Running,Camping
+IND-100312,Ava,Larsen,ava.larsen312@example.com,Asheville,NC,US,Platinum,2024-06-02T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100313,Diego,O'Connor,diego.oconnor313@example.com,Burlington,VT,US,Gold,2024-08-31T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100314,Leilani,Kowalski,leilani.kowalski314@example.com,Portland,OR,US,Platinum,2025-12-02T12:00:00Z,loyal_drifter,Running,Camping
+IND-100315,Freya,Ivanov,freya.ivanov315@example.com,San Diego,CA,US,Silver,2023-07-25T12:00:00Z,discount_hunter,Camping,Winter Sports
+IND-100316,Ravi,Brown,ravi.brown316@example.com,Seattle,WA,US,Gold,2024-03-19T12:00:00Z,loyal_drifter,Cycling,Winter Sports
+IND-100317,Ava,Brown,ava.brown317@example.com,Boise,ID,US,Bronze,2025-04-27T12:00:00Z,window_shopper,Hiking,Camping
+IND-100318,Ethan,Patel,ethan.patel318@example.com,Boise,ID,US,Gold,2023-10-18T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100319,Isla,Fischer,isla.fischer319@example.com,Boise,ID,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Running,Hiking
+IND-100320,Zoe,Diallo,zoe.diallo320@example.com,Seattle,WA,US,Gold,2025-12-15T12:00:00Z,loyal_drifter,Water Sports,Cycling
+IND-100321,Marcus,Berg,marcus.berg321@example.com,Boulder,CO,US,Gold,2024-08-04T12:00:00Z,omni_consistent,Winter Sports,Running
+IND-100322,Mateo,Mbeki,mateo.mbeki322@example.com,Burlington,VT,US,Gold,2025-07-10T12:00:00Z,discount_hunter,Hiking,Cycling
+IND-100323,Ingrid,Rossi,ingrid.rossi323@example.com,Minneapolis,MN,US,Platinum,2024-10-12T12:00:00Z,loyal_drifter,Running,Water Sports
+IND-100324,Nina,Tanaka,nina.tanaka324@example.com,Salt Lake City,UT,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Camping,Water Sports
+IND-100325,Ingrid,Costa,ingrid.costa325@example.com,Boise,ID,US,Bronze,2023-07-11T12:00:00Z,window_shopper,Running,Camping
+IND-100326,Noah,Chen,noah.chen326@example.com,Austin,TX,US,Bronze,2025-12-26T12:00:00Z,window_shopper,Running,Water Sports
+IND-100327,Zoe,Tanaka,zoe.tanaka327@example.com,Asheville,NC,US,Platinum,2025-09-20T12:00:00Z,loyal_drifter,Winter Sports,Water Sports
+IND-100328,Jamal,Nakamura,jamal.nakamura328@example.com,Boulder,CO,US,Silver,2026-02-19T12:00:00Z,discount_hunter,Hiking,Water Sports
+IND-100329,Tomas,Costa,tomas.costa329@example.com,Missoula,MT,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Winter Sports,Cycling
+IND-100330,Elena,Fischer,elena.fischer330@example.com,San Diego,CA,US,Silver,2025-10-04T12:00:00Z,discount_hunter,Hiking,Camping
+IND-100331,Dmitri,Rossi,dmitri.rossi331@example.com,Boise,ID,US,Gold,2025-12-18T12:00:00Z,omni_consistent,Hiking,Camping
+IND-100332,Tomas,Andersson,tomas.andersson332@example.com,Boise,ID,US,Platinum,2025-07-14T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100333,Freya,Novak,freya.novak333@example.com,Salt Lake City,UT,US,Gold,2023-07-22T12:00:00Z,discount_hunter,Running,Camping
+IND-100334,Ingrid,Costa,ingrid.costa334@example.com,San Diego,CA,US,Gold,2024-01-02T12:00:00Z,omni_consistent,Running,Hiking
+IND-100335,Priya,Kowalski,priya.kowalski335@example.com,Portland,OR,US,Gold,2024-08-16T12:00:00Z,discount_hunter,Hiking,Winter Sports
+IND-100336,Mateo,Smith,mateo.smith336@example.com,San Diego,CA,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Winter Sports,Camping
+IND-100337,Mateo,Okafor,mateo.okafor337@example.com,Chattanooga,TN,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Cycling,Water Sports
+IND-100338,Ravi,Silva,ravi.silva338@example.com,Asheville,NC,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Cycling,Camping
+IND-100339,Maya,Chen,maya.chen339@example.com,Bend,OR,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Cycling,Hiking
+IND-100340,Aria,Ivanov,aria.ivanov340@example.com,Seattle,WA,US,Silver,2023-07-25T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100341,Sofia,Brown,sofia.brown341@example.com,Boise,ID,US,Bronze,2026-06-19T12:00:00Z,new_visitor,Running,Water Sports
+IND-100342,Zoe,Mbeki,zoe.mbeki342@example.com,Chattanooga,TN,US,Platinum,2023-08-05T12:00:00Z,lapsed_vip,Running,Camping
+IND-100343,Liam,Chen,liam.chen343@example.com,San Diego,CA,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Water Sports,Winter Sports
+IND-100344,Zoe,Martinez,zoe.martinez344@example.com,Austin,TX,US,Platinum,2023-08-14T12:00:00Z,lapsed_vip,Hiking,Water Sports
+IND-100345,Ethan,Martinez,ethan.martinez345@example.com,Portland,OR,US,Silver,2024-05-24T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100346,Ravi,Chen,ravi.chen346@example.com,Missoula,MT,US,Platinum,2025-03-12T12:00:00Z,loyal_drifter,Cycling,Winter Sports
+IND-100347,Sofia,Rossi,sofia.rossi347@example.com,Missoula,MT,US,Bronze,2024-05-07T12:00:00Z,window_shopper,Hiking,Running
+IND-100348,Elena,O'Connor,elena.oconnor348@example.com,Salt Lake City,UT,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Running,Camping
+IND-100349,Isla,Tanaka,isla.tanaka349@example.com,Denver,CO,US,Bronze,2026-06-26T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100350,Liam,Haddad,liam.haddad350@example.com,Austin,TX,US,Silver,2025-06-30T12:00:00Z,omni_consistent,Winter Sports,Cycling
+IND-100351,Dmitri,Silva,dmitri.silva351@example.com,Bend,OR,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100352,Maya,Costa,maya.costa352@example.com,Boulder,CO,US,Silver,2024-06-29T12:00:00Z,omni_consistent,Water Sports,Winter Sports
+IND-100353,Dmitri,Kim,dmitri.kim353@example.com,Boulder,CO,US,Bronze,2024-07-17T12:00:00Z,window_shopper,Cycling,Water Sports
+IND-100354,Liam,Martinez,liam.martinez354@example.com,Boise,ID,US,Bronze,2024-06-23T12:00:00Z,window_shopper,Camping,Hiking
+IND-100355,Nina,Ali,nina.ali355@example.com,Portland,OR,US,Bronze,2023-09-11T12:00:00Z,window_shopper,Running,Water Sports
+IND-100356,Marcus,Nakamura,marcus.nakamura356@example.com,Austin,TX,US,Gold,2025-06-03T12:00:00Z,omni_consistent,Running,Cycling
+IND-100357,Zoe,Rossi,zoe.rossi357@example.com,Salt Lake City,UT,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Camping,Cycling
+IND-100358,Andre,Johnson,andre.johnson358@example.com,Asheville,NC,US,Bronze,2024-08-06T12:00:00Z,window_shopper,Winter Sports,Hiking
+IND-100359,Aria,Dubois,aria.dubois359@example.com,Bend,OR,US,Platinum,2024-03-06T12:00:00Z,omni_consistent,Cycling,Winter Sports
+IND-100360,Tomas,Smith,tomas.smith360@example.com,Asheville,NC,US,Silver,2024-08-27T12:00:00Z,discount_hunter,Cycling,Water Sports
+IND-100361,Harper,Brown,harper.brown361@example.com,Minneapolis,MN,US,Gold,2025-09-09T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100362,Nina,Kim,nina.kim362@example.com,Missoula,MT,US,Platinum,2024-07-02T12:00:00Z,lapsed_vip,Running,Cycling
+IND-100363,Aria,Haddad,aria.haddad363@example.com,Boulder,CO,US,Silver,2024-04-13T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100364,Zoe,O'Connor,zoe.oconnor364@example.com,Bend,OR,US,Silver,2024-02-19T12:00:00Z,omni_consistent,Water Sports,Cycling
+IND-100365,Dmitri,Tanaka,dmitri.tanaka365@example.com,Austin,TX,US,Gold,2025-01-25T12:00:00Z,omni_consistent,Hiking,Cycling
+IND-100366,Tomas,Okafor,tomas.okafor366@example.com,Asheville,NC,US,Silver,2024-02-25T12:00:00Z,omni_consistent,Water Sports,Running
+IND-100367,Mason,Patel,mason.patel367@example.com,Bend,OR,US,Gold,2024-10-31T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100368,Marcus,Haddad,marcus.haddad368@example.com,Denver,CO,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100369,Liam,Martinez,liam.martinez369@example.com,Portland,OR,US,Platinum,2023-06-08T12:00:00Z,lapsed_vip,Camping,Winter Sports
+IND-100370,Freya,Tanaka,freya.tanaka370@example.com,Asheville,NC,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Winter Sports,Cycling
+IND-100371,Owen,Kim,owen.kim371@example.com,Boulder,CO,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Camping,Running
+IND-100372,Harper,Nguyen,harper.nguyen372@example.com,Minneapolis,MN,US,Bronze,2025-08-24T12:00:00Z,window_shopper,Cycling,Water Sports
+IND-100373,Jamal,Johnson,jamal.johnson373@example.com,Boise,ID,US,Gold,2025-04-21T12:00:00Z,omni_consistent,Winter Sports,Hiking
+IND-100374,Priya,Berg,priya.berg374@example.com,Austin,TX,US,Platinum,2024-12-12T12:00:00Z,lapsed_vip,Running,Cycling
+IND-100375,Kai,Costa,kai.costa375@example.com,Burlington,VT,US,Silver,2024-07-30T12:00:00Z,omni_consistent,Water Sports,Cycling
+IND-100376,Lucas,Silva,lucas.silva376@example.com,Boise,ID,US,Platinum,2023-10-08T12:00:00Z,lapsed_vip,Hiking,Cycling
+IND-100377,Tomas,Andersson,tomas.andersson377@example.com,Boulder,CO,US,Gold,2025-07-16T12:00:00Z,discount_hunter,Winter Sports,Camping
+IND-100378,Camille,Rossi,camille.rossi378@example.com,Chattanooga,TN,US,Gold,2025-10-20T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100379,Marcus,Johnson,marcus.johnson379@example.com,Boulder,CO,US,Bronze,2024-05-05T12:00:00Z,window_shopper,Running,Cycling
+IND-100380,Noah,Dubois,noah.dubois380@example.com,Salt Lake City,UT,US,Silver,2025-10-29T12:00:00Z,omni_consistent,Hiking,Winter Sports
+IND-100381,Kai,Ali,kai.ali381@example.com,Salt Lake City,UT,US,Silver,2025-07-26T12:00:00Z,omni_consistent,Winter Sports,Running
+IND-100382,Ingrid,Chen,ingrid.chen382@example.com,Missoula,MT,US,Platinum,2023-11-24T12:00:00Z,loyal_drifter,Winter Sports,Hiking
+IND-100383,Marcus,Nakamura,marcus.nakamura383@example.com,Burlington,VT,US,Platinum,2025-10-14T12:00:00Z,omni_consistent,Winter Sports,Camping
+IND-100384,Elena,O'Connor,elena.oconnor384@example.com,Austin,TX,US,Gold,2024-03-24T12:00:00Z,omni_consistent,Water Sports,Camping
+IND-100385,Dmitri,Mbeki,dmitri.mbeki385@example.com,Bend,OR,US,Platinum,2023-07-06T12:00:00Z,lapsed_vip,Camping,Hiking
+IND-100386,Priya,Brown,priya.brown386@example.com,Asheville,NC,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Running,Cycling
+IND-100387,Jamal,O'Connor,jamal.oconnor387@example.com,Salt Lake City,UT,US,Silver,2023-07-25T12:00:00Z,discount_hunter,Winter Sports,Running
+IND-100388,Leilani,Okafor,leilani.okafor388@example.com,San Diego,CA,US,Gold,2024-02-06T12:00:00Z,loyal_drifter,Winter Sports,Hiking
+IND-100389,Sofia,Haddad,sofia.haddad389@example.com,Boulder,CO,US,Gold,2025-01-19T12:00:00Z,loyal_drifter,Hiking,Winter Sports
+IND-100390,Liam,Rossi,liam.rossi390@example.com,Boulder,CO,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Running,Camping
+IND-100391,Leilani,Kim,leilani.kim391@example.com,Missoula,MT,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100392,Sofia,O'Connor,sofia.oconnor392@example.com,Boise,ID,US,Gold,2026-01-05T12:00:00Z,omni_consistent,Running,Winter Sports
+IND-100393,Jamal,Ali,jamal.ali393@example.com,San Diego,CA,US,Bronze,2024-03-05T12:00:00Z,window_shopper,Winter Sports,Camping
+IND-100394,Ingrid,Novak,ingrid.novak394@example.com,Boulder,CO,US,Platinum,2022-11-27T12:00:00Z,lapsed_vip,Winter Sports,Hiking
+IND-100395,Isla,Garcia,isla.garcia395@example.com,Portland,OR,US,Platinum,2025-08-24T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100396,Lucas,Silva,lucas.silva396@example.com,Seattle,WA,US,Bronze,2026-06-18T12:00:00Z,new_visitor,Running,Hiking
+IND-100397,Maya,Nguyen,maya.nguyen397@example.com,Salt Lake City,UT,US,Platinum,2023-10-09T12:00:00Z,loyal_drifter,Camping,Winter Sports
+IND-100398,Camille,Kowalski,camille.kowalski398@example.com,Boulder,CO,US,Platinum,2023-07-21T12:00:00Z,loyal_drifter,Running,Cycling
+IND-100399,Jamal,O'Connor,jamal.oconnor399@example.com,Asheville,NC,US,Bronze,2026-06-19T12:00:00Z,new_visitor,Running,Water Sports
+IND-100400,Kai,Reyes,kai.reyes400@example.com,Salt Lake City,UT,US,Silver,2023-07-02T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100401,Mason,Haddad,mason.haddad401@example.com,Portland,OR,US,Gold,2025-10-18T12:00:00Z,omni_consistent,Hiking,Cycling
+IND-100402,Harper,Novak,harper.novak402@example.com,Denver,CO,US,Gold,2024-08-07T12:00:00Z,loyal_drifter,Camping,Cycling
+IND-100403,Aria,Andersson,aria.andersson403@example.com,Portland,OR,US,Bronze,2026-06-29T12:00:00Z,new_visitor,Hiking,Running
+IND-100404,Ingrid,Haddad,ingrid.haddad404@example.com,San Diego,CA,US,Platinum,2023-12-23T12:00:00Z,lapsed_vip,Camping,Winter Sports
+IND-100405,Kai,Fischer,kai.fischer405@example.com,Minneapolis,MN,US,Gold,2024-03-02T12:00:00Z,omni_consistent,Hiking,Cycling
+IND-100406,Diego,Martinez,diego.martinez406@example.com,Bend,OR,US,Gold,2024-05-14T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100407,Noah,Mbeki,noah.mbeki407@example.com,Boise,ID,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100408,Chloe,Novak,chloe.novak408@example.com,Salt Lake City,UT,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Cycling,Camping
+IND-100409,Mason,Novak,mason.novak409@example.com,San Diego,CA,US,Silver,2025-05-22T12:00:00Z,discount_hunter,Hiking,Camping
+IND-100410,Chloe,Garcia,chloe.garcia410@example.com,Burlington,VT,US,Gold,2025-09-21T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100411,Tomas,Ivanov,tomas.ivanov411@example.com,Austin,TX,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Water Sports,Cycling
+IND-100412,Diego,Nakamura,diego.nakamura412@example.com,Portland,OR,US,Gold,2024-12-03T12:00:00Z,discount_hunter,Water Sports,Winter Sports
+IND-100413,Ravi,Haddad,ravi.haddad413@example.com,San Diego,CA,US,Gold,2023-09-17T12:00:00Z,omni_consistent,Cycling,Camping
+IND-100414,Jamal,Smith,jamal.smith414@example.com,Boulder,CO,US,Silver,2024-09-20T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100415,Aria,Martinez,aria.martinez415@example.com,Chattanooga,TN,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Camping,Water Sports
+IND-100416,Ravi,O'Connor,ravi.oconnor416@example.com,Asheville,NC,US,Platinum,2024-09-11T12:00:00Z,loyal_drifter,Hiking,Cycling
+IND-100417,Mason,Garcia,mason.garcia417@example.com,Seattle,WA,US,Platinum,2023-11-26T12:00:00Z,loyal_drifter,Cycling,Hiking
+IND-100418,Ava,Fischer,ava.fischer418@example.com,Asheville,NC,US,Platinum,2025-12-05T12:00:00Z,loyal_drifter,Cycling,Running
+IND-100419,Zoe,Nguyen,zoe.nguyen419@example.com,Seattle,WA,US,Bronze,2023-10-16T12:00:00Z,window_shopper,Camping,Water Sports
+IND-100420,Ingrid,Nakamura,ingrid.nakamura420@example.com,Denver,CO,US,Gold,2025-08-28T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100421,Priya,Ivanov,priya.ivanov421@example.com,Boulder,CO,US,Gold,2025-09-24T12:00:00Z,loyal_drifter,Water Sports,Hiking
+IND-100422,Zoe,Rossi,zoe.rossi422@example.com,Denver,CO,US,Gold,2025-09-29T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100423,Freya,Mbeki,freya.mbeki423@example.com,Boise,ID,US,Gold,2026-03-01T12:00:00Z,omni_consistent,Hiking,Running
+IND-100424,Jamal,Dubois,jamal.dubois424@example.com,Portland,OR,US,Gold,2023-09-05T12:00:00Z,omni_consistent,Water Sports,Running
+IND-100425,Noah,Haddad,noah.haddad425@example.com,Seattle,WA,US,Platinum,2023-08-05T12:00:00Z,loyal_drifter,Hiking,Running
+IND-100426,Nina,Okafor,nina.okafor426@example.com,Missoula,MT,US,Platinum,2026-02-19T12:00:00Z,omni_consistent,Running,Winter Sports
+IND-100427,Ingrid,Costa,ingrid.costa427@example.com,Denver,CO,US,Silver,2023-08-10T12:00:00Z,discount_hunter,Hiking,Water Sports
+IND-100428,Ingrid,Nakamura,ingrid.nakamura428@example.com,Salt Lake City,UT,US,Platinum,2025-07-14T12:00:00Z,omni_consistent,Cycling,Hiking
+IND-100429,Marcus,Martinez,marcus.martinez429@example.com,Seattle,WA,US,Gold,2024-02-13T12:00:00Z,loyal_drifter,Water Sports,Running
+IND-100430,Priya,Garcia,priya.garcia430@example.com,Asheville,NC,US,Gold,2025-10-19T12:00:00Z,omni_consistent,Camping,Water Sports
+IND-100431,Diego,Garcia,diego.garcia431@example.com,Salt Lake City,UT,US,Platinum,2024-10-29T12:00:00Z,lapsed_vip,Water Sports,Running
+IND-100432,Chloe,Okafor,chloe.okafor432@example.com,Austin,TX,US,Gold,2023-10-01T12:00:00Z,omni_consistent,Running,Hiking
+IND-100433,Ingrid,Nakamura,ingrid.nakamura433@example.com,Boise,ID,US,Gold,2023-09-20T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100434,Aria,Tanaka,aria.tanaka434@example.com,Missoula,MT,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Camping,Winter Sports
+IND-100435,Noah,Diallo,noah.diallo435@example.com,Seattle,WA,US,Silver,2025-07-18T12:00:00Z,discount_hunter,Hiking,Running
+IND-100436,Freya,Kim,freya.kim436@example.com,Portland,OR,US,Bronze,2025-01-06T12:00:00Z,window_shopper,Hiking,Winter Sports
+IND-100437,Jamal,Patel,jamal.patel437@example.com,Denver,CO,US,Platinum,2024-06-03T12:00:00Z,loyal_drifter,Running,Cycling
+IND-100438,Andre,Kim,andre.kim438@example.com,Burlington,VT,US,Silver,2023-11-20T12:00:00Z,omni_consistent,Camping,Cycling
+IND-100439,Maya,Okafor,maya.okafor439@example.com,Boise,ID,US,Silver,2024-07-27T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100440,Camille,Chen,camille.chen440@example.com,Asheville,NC,US,Silver,2026-02-22T12:00:00Z,omni_consistent,Water Sports,Running
+IND-100441,Lucas,Smith,lucas.smith441@example.com,Boise,ID,US,Platinum,2025-07-01T12:00:00Z,loyal_drifter,Hiking,Running
+IND-100442,Andre,Martinez,andre.martinez442@example.com,Denver,CO,US,Platinum,2025-10-15T12:00:00Z,omni_consistent,Cycling,Water Sports
+IND-100443,Priya,Ivanov,priya.ivanov443@example.com,Portland,OR,US,Gold,2025-09-10T12:00:00Z,omni_consistent,Hiking,Water Sports
+IND-100444,Ethan,Mbeki,ethan.mbeki444@example.com,San Diego,CA,US,Bronze,2026-06-25T12:00:00Z,new_visitor,Hiking,Water Sports
+IND-100445,Leilani,Kim,leilani.kim445@example.com,Asheville,NC,US,Gold,2023-11-04T12:00:00Z,discount_hunter,Hiking,Cycling
+IND-100446,Ava,Johnson,ava.johnson446@example.com,Chattanooga,TN,US,Gold,2025-09-24T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100447,Aria,Reyes,aria.reyes447@example.com,San Diego,CA,US,Platinum,2025-06-24T12:00:00Z,omni_consistent,Running,Cycling
+IND-100448,Mason,Nguyen,mason.nguyen448@example.com,Bend,OR,US,Platinum,2025-02-22T12:00:00Z,loyal_drifter,Hiking,Water Sports
+IND-100449,Dmitri,Berg,dmitri.berg449@example.com,Denver,CO,US,Gold,2025-11-18T12:00:00Z,omni_consistent,Camping,Winter Sports
+IND-100450,Harper,Larsen,harper.larsen450@example.com,San Diego,CA,US,Platinum,2025-08-30T12:00:00Z,loyal_drifter,Hiking,Water Sports
+IND-100451,Leilani,Chen,leilani.chen451@example.com,Chattanooga,TN,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Winter Sports,Water Sports
+IND-100452,Owen,O'Connor,owen.oconnor452@example.com,Asheville,NC,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Hiking,Running
+IND-100453,Jamal,Ivanov,jamal.ivanov453@example.com,Asheville,NC,US,Bronze,2026-06-27T12:00:00Z,new_visitor,Winter Sports,Running
+IND-100454,Aria,Nakamura,aria.nakamura454@example.com,Missoula,MT,US,Gold,2024-02-25T12:00:00Z,omni_consistent,Hiking,Cycling
+IND-100455,Freya,Nguyen,freya.nguyen455@example.com,Salt Lake City,UT,US,Bronze,2025-03-15T12:00:00Z,window_shopper,Cycling,Running
+IND-100456,Jamal,Patel,jamal.patel456@example.com,Boise,ID,US,Silver,2025-06-02T12:00:00Z,discount_hunter,Hiking,Cycling
+IND-100457,Ingrid,Kowalski,ingrid.kowalski457@example.com,Missoula,MT,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Hiking,Winter Sports
+IND-100458,Freya,Brown,freya.brown458@example.com,Seattle,WA,US,Platinum,2025-01-04T12:00:00Z,loyal_drifter,Running,Winter Sports
+IND-100459,Harper,Martinez,harper.martinez459@example.com,Minneapolis,MN,US,Platinum,2025-07-05T12:00:00Z,omni_consistent,Winter Sports,Camping
+IND-100460,Freya,Nakamura,freya.nakamura460@example.com,Asheville,NC,US,Bronze,2024-03-18T12:00:00Z,window_shopper,Camping,Cycling
+IND-100461,Ingrid,Weber,ingrid.weber461@example.com,Salt Lake City,UT,US,Silver,2024-02-28T12:00:00Z,discount_hunter,Cycling,Water Sports
+IND-100462,Kai,Chen,kai.chen462@example.com,Denver,CO,US,Bronze,2026-06-17T12:00:00Z,new_visitor,Winter Sports,Camping
+IND-100463,Camille,Okafor,camille.okafor463@example.com,Missoula,MT,US,Platinum,2024-03-04T12:00:00Z,loyal_drifter,Winter Sports,Water Sports
+IND-100464,Maya,Dubois,maya.dubois464@example.com,Bend,OR,US,Platinum,2024-02-24T12:00:00Z,lapsed_vip,Winter Sports,Running
+IND-100465,Kai,Reyes,kai.reyes465@example.com,Seattle,WA,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Water Sports,Hiking
+IND-100466,Leilani,Ali,leilani.ali466@example.com,Boise,ID,US,Silver,2024-03-28T12:00:00Z,omni_consistent,Winter Sports,Hiking
+IND-100467,Nina,Chen,nina.chen467@example.com,Salt Lake City,UT,US,Platinum,2024-05-30T12:00:00Z,loyal_drifter,Hiking,Camping
+IND-100468,Ethan,Johnson,ethan.johnson468@example.com,Chattanooga,TN,US,Gold,2024-09-19T12:00:00Z,omni_consistent,Running,Water Sports
+IND-100469,Owen,Patel,owen.patel469@example.com,Missoula,MT,US,Platinum,2025-07-08T12:00:00Z,loyal_drifter,Running,Camping
+IND-100470,Tomas,Dubois,tomas.dubois470@example.com,San Diego,CA,US,Bronze,2024-03-01T12:00:00Z,window_shopper,Hiking,Camping
+IND-100471,Maya,Martinez,maya.martinez471@example.com,Portland,OR,US,Bronze,2025-06-02T12:00:00Z,window_shopper,Water Sports,Hiking
+IND-100472,Marcus,Martinez,marcus.martinez472@example.com,Salt Lake City,UT,US,Silver,2026-01-08T12:00:00Z,discount_hunter,Cycling,Winter Sports
+IND-100473,Mateo,Garcia,mateo.garcia473@example.com,Denver,CO,US,Bronze,2025-05-22T12:00:00Z,window_shopper,Hiking,Camping
+IND-100474,Marcus,Mbeki,marcus.mbeki474@example.com,Boise,ID,US,Gold,2025-02-17T12:00:00Z,omni_consistent,Running,Cycling
+IND-100475,Liam,Dubois,liam.dubois475@example.com,Salt Lake City,UT,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Cycling,Winter Sports
+IND-100476,Priya,Johnson,priya.johnson476@example.com,Portland,OR,US,Platinum,2024-03-03T12:00:00Z,lapsed_vip,Winter Sports,Water Sports
+IND-100477,Priya,Rossi,priya.rossi477@example.com,Portland,OR,US,Bronze,2025-06-10T12:00:00Z,window_shopper,Camping,Water Sports
+IND-100478,Freya,Garcia,freya.garcia478@example.com,Chattanooga,TN,US,Silver,2023-09-03T12:00:00Z,discount_hunter,Running,Camping
+IND-100479,Tomas,Reyes,tomas.reyes479@example.com,Seattle,WA,US,Bronze,2026-06-21T12:00:00Z,new_visitor,Water Sports,Cycling
+IND-100480,Sofia,Weber,sofia.weber480@example.com,Boulder,CO,US,Bronze,2025-06-08T12:00:00Z,window_shopper,Hiking,Winter Sports
+IND-100481,Ava,Larsen,ava.larsen481@example.com,Burlington,VT,US,Silver,2024-07-23T12:00:00Z,omni_consistent,Water Sports,Hiking
+IND-100482,Ravi,Berg,ravi.berg482@example.com,San Diego,CA,US,Bronze,2024-04-28T12:00:00Z,window_shopper,Hiking,Cycling
+IND-100483,Kai,Patel,kai.patel483@example.com,Salt Lake City,UT,US,Gold,2024-10-24T12:00:00Z,loyal_drifter,Camping,Hiking
+IND-100484,Isla,O'Connor,isla.oconnor484@example.com,Burlington,VT,US,Bronze,2026-06-22T12:00:00Z,new_visitor,Water Sports,Running
+IND-100485,Ingrid,Patel,ingrid.patel485@example.com,Missoula,MT,US,Gold,2024-12-22T12:00:00Z,omni_consistent,Running,Hiking
+IND-100486,Isla,Tanaka,isla.tanaka486@example.com,Burlington,VT,US,Bronze,2026-01-04T12:00:00Z,window_shopper,Cycling,Camping
+IND-100487,Elena,Novak,elena.novak487@example.com,Portland,OR,US,Platinum,2024-10-16T12:00:00Z,lapsed_vip,Hiking,Winter Sports
+IND-100488,Liam,Ivanov,liam.ivanov488@example.com,Boulder,CO,US,Bronze,2024-08-05T12:00:00Z,discount_hunter,Running,Camping
+IND-100489,Aria,Ivanov,aria.ivanov489@example.com,Bend,OR,US,Bronze,2025-12-28T12:00:00Z,window_shopper,Camping,Hiking
+IND-100490,Sofia,Tanaka,sofia.tanaka490@example.com,Portland,OR,US,Gold,2025-10-07T12:00:00Z,omni_consistent,Camping,Running
+IND-100491,Diego,Diallo,diego.diallo491@example.com,Burlington,VT,US,Silver,2023-11-21T12:00:00Z,omni_consistent,Water Sports,Running
+IND-100492,Sofia,Patel,sofia.patel492@example.com,Missoula,MT,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Hiking,Camping
+IND-100493,Jamal,Reyes,jamal.reyes493@example.com,Austin,TX,US,Gold,2024-01-26T12:00:00Z,omni_consistent,Winter Sports,Camping
+IND-100494,Leilani,Haddad,leilani.haddad494@example.com,Salt Lake City,UT,US,Gold,2025-09-08T12:00:00Z,omni_consistent,Camping,Running
+IND-100495,Ravi,Garcia,ravi.garcia495@example.com,Asheville,NC,US,Bronze,2026-06-24T12:00:00Z,new_visitor,Running,Hiking
+IND-100496,Andre,Johnson,andre.johnson496@example.com,Austin,TX,US,Bronze,2025-02-15T12:00:00Z,window_shopper,Water Sports,Running
+IND-100497,Freya,Martinez,freya.martinez497@example.com,Bend,OR,US,Bronze,2026-06-20T12:00:00Z,new_visitor,Hiking,Cycling
+IND-100498,Mason,Patel,mason.patel498@example.com,Salt Lake City,UT,US,Platinum,2024-12-23T12:00:00Z,lapsed_vip,Hiking,Water Sports
+IND-100499,Chloe,O'Connor,chloe.oconnor499@example.com,Salt Lake City,UT,US,Bronze,2026-06-30T12:00:00Z,new_visitor,Hiking,Camping
