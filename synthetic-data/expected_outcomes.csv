@@ -1,0 +1,501 @@
+IndividualId,Persona,AnchorCategory,DriftCategory,Expected_BYOM_Prediction,Expected_Personalization_Recommendation,Systems
+IND-100000,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100001,window_shopper,Water Sports,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100002,omni_consistent,Cycling,Running,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100003,omni_consistent,Running,Winter Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100004,loyal_drifter,Cycling,Water Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100005,new_visitor,Running,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100006,loyal_drifter,Winter Sports,Running,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100007,lapsed_vip,Camping,Cycling,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100008,loyal_drifter,Winter Sports,Hiking,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100009,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100010,lapsed_vip,Winter Sports,Camping,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100011,window_shopper,Camping,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100012,loyal_drifter,Winter Sports,Running,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100013,discount_hunter,Hiking,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100014,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100015,new_visitor,Winter Sports,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100016,new_visitor,Camping,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100017,loyal_drifter,Cycling,Hiking,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100018,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100019,omni_consistent,Running,Water Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100020,loyal_drifter,Water Sports,Camping,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100021,new_visitor,Running,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100022,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100023,window_shopper,Running,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100024,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100025,discount_hunter,Camping,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100026,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100027,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100028,discount_hunter,Cycling,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100029,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100030,discount_hunter,Cycling,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100031,new_visitor,Water Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100032,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100033,loyal_drifter,Winter Sports,Camping,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100034,lapsed_vip,Water Sports,Running,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100035,loyal_drifter,Winter Sports,Water Sports,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100036,window_shopper,Running,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100037,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100038,window_shopper,Water Sports,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100039,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100040,lapsed_vip,Cycling,Hiking,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100041,lapsed_vip,Running,Cycling,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100042,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100043,loyal_drifter,Running,Hiking,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100044,omni_consistent,Water Sports,Camping,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100045,omni_consistent,Running,Water Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100046,omni_consistent,Hiking,Running,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100047,discount_hunter,Water Sports,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100048,lapsed_vip,Cycling,Camping,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100049,loyal_drifter,Camping,Water Sports,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100050,window_shopper,Cycling,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100051,loyal_drifter,Camping,Hiking,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100052,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100053,new_visitor,Running,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100054,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100055,discount_hunter,Running,Hiking,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100056,window_shopper,Cycling,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100057,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100058,window_shopper,Running,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100059,window_shopper,Camping,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100060,omni_consistent,Hiking,Winter Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100061,loyal_drifter,Cycling,Water Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100062,omni_consistent,Winter Sports,Hiking,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100063,loyal_drifter,Running,Camping,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100064,new_visitor,Camping,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100065,lapsed_vip,Water Sports,Winter Sports,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100066,omni_consistent,Running,Camping,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100067,lapsed_vip,Camping,Cycling,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100068,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100069,loyal_drifter,Winter Sports,Running,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100070,loyal_drifter,Running,Water Sports,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100071,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100072,window_shopper,Winter Sports,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100073,window_shopper,Hiking,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100074,lapsed_vip,Cycling,Camping,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100075,new_visitor,Winter Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100076,omni_consistent,Running,Camping,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100077,window_shopper,Cycling,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100078,new_visitor,Hiking,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100079,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100080,new_visitor,Running,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100081,loyal_drifter,Winter Sports,Water Sports,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100082,lapsed_vip,Hiking,Water Sports,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100083,lapsed_vip,Camping,Cycling,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100084,lapsed_vip,Winter Sports,Hiking,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100085,lapsed_vip,Camping,Hiking,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100086,omni_consistent,Hiking,Camping,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100087,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100088,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100089,discount_hunter,Camping,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100090,discount_hunter,Water Sports,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100091,window_shopper,Running,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100092,window_shopper,Camping,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100093,new_visitor,Water Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100094,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100095,window_shopper,Cycling,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100096,new_visitor,Water Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100097,loyal_drifter,Camping,Water Sports,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100098,omni_consistent,Camping,Hiking,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100099,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100100,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100101,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100102,window_shopper,Water Sports,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100103,lapsed_vip,Running,Water Sports,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100104,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100105,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100106,discount_hunter,Winter Sports,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100107,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100108,omni_consistent,Running,Camping,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100109,omni_consistent,Winter Sports,Water Sports,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100110,omni_consistent,Camping,Hiking,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100111,new_visitor,Camping,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100112,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100113,new_visitor,Cycling,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100114,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100115,window_shopper,Camping,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100116,discount_hunter,Running,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100117,new_visitor,Winter Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100118,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100119,omni_consistent,Water Sports,Running,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100120,window_shopper,Winter Sports,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100121,new_visitor,Cycling,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100122,window_shopper,Winter Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100123,new_visitor,Winter Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100124,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100125,omni_consistent,Cycling,Winter Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100126,window_shopper,Hiking,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100127,window_shopper,Water Sports,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100128,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100129,new_visitor,Cycling,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100130,new_visitor,Water Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100131,new_visitor,Running,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100132,lapsed_vip,Hiking,Winter Sports,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100133,omni_consistent,Water Sports,Camping,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100134,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100135,discount_hunter,Hiking,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100136,window_shopper,Hiking,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100137,new_visitor,Water Sports,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100138,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100139,new_visitor,Running,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100140,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100141,new_visitor,Water Sports,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100142,discount_hunter,Winter Sports,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100143,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100144,window_shopper,Winter Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100145,new_visitor,Cycling,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100146,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100147,lapsed_vip,Water Sports,Winter Sports,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100148,discount_hunter,Camping,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100149,loyal_drifter,Water Sports,Cycling,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100150,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100151,omni_consistent,Hiking,Camping,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100152,discount_hunter,Winter Sports,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100153,new_visitor,Camping,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100154,loyal_drifter,Winter Sports,Camping,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100155,loyal_drifter,Water Sports,Hiking,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100156,window_shopper,Water Sports,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100157,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100158,omni_consistent,Running,Camping,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100159,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100160,omni_consistent,Running,Hiking,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100161,loyal_drifter,Cycling,Running,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100162,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100163,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100164,new_visitor,Running,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100165,discount_hunter,Winter Sports,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100166,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100167,window_shopper,Running,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100168,new_visitor,Running,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100169,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100170,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100171,discount_hunter,Camping,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100172,new_visitor,Winter Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100173,new_visitor,Camping,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100174,lapsed_vip,Running,Camping,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100175,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100176,lapsed_vip,Running,Camping,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100177,omni_consistent,Winter Sports,Camping,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100178,omni_consistent,Running,Camping,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100179,new_visitor,Water Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100180,window_shopper,Water Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100181,omni_consistent,Cycling,Winter Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100182,omni_consistent,Hiking,Running,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100183,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100184,loyal_drifter,Hiking,Running,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100185,window_shopper,Camping,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100186,discount_hunter,Winter Sports,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100187,omni_consistent,Hiking,Winter Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100188,window_shopper,Running,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100189,loyal_drifter,Cycling,Winter Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100190,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100191,loyal_drifter,Hiking,Water Sports,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100192,new_visitor,Cycling,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100193,discount_hunter,Water Sports,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100194,loyal_drifter,Hiking,Camping,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100195,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100196,window_shopper,Cycling,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100197,window_shopper,Camping,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100198,omni_consistent,Running,Water Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100199,omni_consistent,Hiking,Camping,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100200,new_visitor,Hiking,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100201,discount_hunter,Running,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100202,omni_consistent,Water Sports,Cycling,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100203,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100204,loyal_drifter,Camping,Running,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100205,lapsed_vip,Hiking,Cycling,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100206,window_shopper,Water Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100207,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100208,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100209,lapsed_vip,Hiking,Cycling,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100210,loyal_drifter,Camping,Running,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100211,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100212,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100213,discount_hunter,Camping,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100214,loyal_drifter,Winter Sports,Camping,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100215,window_shopper,Running,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100216,loyal_drifter,Camping,Running,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100217,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100218,omni_consistent,Water Sports,Cycling,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100219,loyal_drifter,Running,Cycling,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100220,loyal_drifter,Cycling,Winter Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100221,discount_hunter,Running,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100222,lapsed_vip,Camping,Cycling,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100223,lapsed_vip,Camping,Hiking,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100224,new_visitor,Winter Sports,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100225,discount_hunter,Water Sports,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100226,window_shopper,Water Sports,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100227,loyal_drifter,Winter Sports,Cycling,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100228,loyal_drifter,Camping,Water Sports,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100229,loyal_drifter,Water Sports,Winter Sports,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100230,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100231,discount_hunter,Camping,Hiking,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100232,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100233,window_shopper,Water Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100234,new_visitor,Winter Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100235,lapsed_vip,Water Sports,Winter Sports,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100236,window_shopper,Running,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100237,omni_consistent,Hiking,Cycling,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100238,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100239,omni_consistent,Winter Sports,Water Sports,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100240,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100241,lapsed_vip,Hiking,Cycling,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100242,discount_hunter,Winter Sports,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100243,lapsed_vip,Hiking,Cycling,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100244,window_shopper,Hiking,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100245,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100246,new_visitor,Winter Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100247,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100248,discount_hunter,Water Sports,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100249,new_visitor,Camping,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100250,loyal_drifter,Running,Water Sports,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100251,new_visitor,Camping,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100252,window_shopper,Hiking,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100253,loyal_drifter,Winter Sports,Running,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100254,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100255,lapsed_vip,Water Sports,Camping,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100256,new_visitor,Camping,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100257,new_visitor,Hiking,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100258,new_visitor,Winter Sports,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100259,discount_hunter,Cycling,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100260,loyal_drifter,Camping,Winter Sports,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100261,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100262,new_visitor,Camping,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100263,window_shopper,Water Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100264,window_shopper,Water Sports,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100265,window_shopper,Hiking,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100266,omni_consistent,Water Sports,Camping,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100267,window_shopper,Winter Sports,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100268,discount_hunter,Water Sports,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100269,new_visitor,Cycling,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100270,new_visitor,Running,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100271,lapsed_vip,Cycling,Running,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100272,omni_consistent,Winter Sports,Camping,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100273,loyal_drifter,Hiking,Cycling,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100274,omni_consistent,Cycling,Winter Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100275,loyal_drifter,Cycling,Camping,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100276,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100277,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100278,new_visitor,Camping,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100279,discount_hunter,Water Sports,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100280,lapsed_vip,Running,Camping,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100281,discount_hunter,Camping,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100282,new_visitor,Winter Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100283,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100284,loyal_drifter,Hiking,Cycling,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100285,loyal_drifter,Running,Water Sports,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100286,omni_consistent,Hiking,Running,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100287,omni_consistent,Hiking,Winter Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100288,lapsed_vip,Winter Sports,Running,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100289,window_shopper,Water Sports,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100290,discount_hunter,Winter Sports,Hiking,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100291,window_shopper,Running,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100292,new_visitor,Water Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100293,window_shopper,Camping,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100294,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100295,loyal_drifter,Running,Hiking,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100296,loyal_drifter,Cycling,Running,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100297,new_visitor,Hiking,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100298,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100299,lapsed_vip,Cycling,Camping,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100300,window_shopper,Camping,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100301,new_visitor,Running,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100302,omni_consistent,Cycling,Winter Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100303,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100304,omni_consistent,Cycling,Running,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100305,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100306,omni_consistent,Water Sports,Camping,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100307,window_shopper,Cycling,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100308,lapsed_vip,Cycling,Water Sports,"High-value win-back: historical anchor category (Cycling), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100309,window_shopper,Camping,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100310,discount_hunter,Running,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100311,window_shopper,Running,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100312,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100313,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100314,loyal_drifter,Running,Camping,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100315,discount_hunter,Camping,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100316,loyal_drifter,Cycling,Winter Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100317,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100318,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100319,new_visitor,Running,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100320,loyal_drifter,Water Sports,Cycling,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100321,omni_consistent,Winter Sports,Running,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100322,discount_hunter,Hiking,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100323,loyal_drifter,Running,Water Sports,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100324,new_visitor,Camping,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100325,window_shopper,Running,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100326,window_shopper,Running,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100327,loyal_drifter,Winter Sports,Water Sports,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100328,discount_hunter,Hiking,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100329,new_visitor,Winter Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100330,discount_hunter,Hiking,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100331,omni_consistent,Hiking,Camping,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100332,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100333,discount_hunter,Running,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100334,omni_consistent,Running,Hiking,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100335,discount_hunter,Hiking,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100336,new_visitor,Winter Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100337,new_visitor,Cycling,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100338,new_visitor,Cycling,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100339,new_visitor,Cycling,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100340,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100341,new_visitor,Running,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100342,lapsed_vip,Running,Camping,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100343,new_visitor,Water Sports,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100344,lapsed_vip,Hiking,Water Sports,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100345,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100346,loyal_drifter,Cycling,Winter Sports,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100347,window_shopper,Hiking,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100348,new_visitor,Running,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100349,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100350,omni_consistent,Winter Sports,Cycling,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100351,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100352,omni_consistent,Water Sports,Winter Sports,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100353,window_shopper,Cycling,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100354,window_shopper,Camping,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100355,window_shopper,Running,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100356,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100357,new_visitor,Camping,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100358,window_shopper,Winter Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100359,omni_consistent,Cycling,Winter Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100360,discount_hunter,Cycling,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100361,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100362,lapsed_vip,Running,Cycling,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100363,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100364,omni_consistent,Water Sports,Cycling,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100365,omni_consistent,Hiking,Cycling,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100366,omni_consistent,Water Sports,Running,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100367,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100368,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100369,lapsed_vip,Camping,Winter Sports,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100370,new_visitor,Winter Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100371,new_visitor,Camping,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100372,window_shopper,Cycling,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100373,omni_consistent,Winter Sports,Hiking,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100374,lapsed_vip,Running,Cycling,"High-value win-back: historical anchor category (Running), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100375,omni_consistent,Water Sports,Cycling,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100376,lapsed_vip,Hiking,Cycling,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100377,discount_hunter,Winter Sports,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100378,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100379,window_shopper,Running,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100380,omni_consistent,Hiking,Winter Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100381,omni_consistent,Winter Sports,Running,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100382,loyal_drifter,Winter Sports,Hiking,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100383,omni_consistent,Winter Sports,Camping,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100384,omni_consistent,Water Sports,Camping,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100385,lapsed_vip,Camping,Hiking,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100386,new_visitor,Running,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100387,discount_hunter,Winter Sports,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100388,loyal_drifter,Winter Sports,Hiking,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100389,loyal_drifter,Hiking,Winter Sports,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100390,new_visitor,Running,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100391,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100392,omni_consistent,Running,Winter Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100393,window_shopper,Winter Sports,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100394,lapsed_vip,Winter Sports,Hiking,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100395,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100396,new_visitor,Running,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100397,loyal_drifter,Camping,Winter Sports,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100398,loyal_drifter,Running,Cycling,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100399,new_visitor,Running,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100400,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100401,omni_consistent,Hiking,Cycling,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100402,loyal_drifter,Camping,Cycling,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100403,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100404,lapsed_vip,Camping,Winter Sports,"High-value win-back: historical anchor category (Camping), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100405,omni_consistent,Hiking,Cycling,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100406,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100407,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100408,new_visitor,Cycling,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100409,discount_hunter,Hiking,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100410,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100411,new_visitor,Water Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100412,discount_hunter,Water Sports,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100413,omni_consistent,Cycling,Camping,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100414,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100415,new_visitor,Camping,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100416,loyal_drifter,Hiking,Cycling,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100417,loyal_drifter,Cycling,Hiking,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100418,loyal_drifter,Cycling,Running,High propensity; next-best-product in ANCHOR category (Cycling) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100419,window_shopper,Camping,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100420,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100421,loyal_drifter,Water Sports,Hiking,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100422,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100423,omni_consistent,Hiking,Running,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100424,omni_consistent,Water Sports,Running,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100425,loyal_drifter,Hiking,Running,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100426,omni_consistent,Running,Winter Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100427,discount_hunter,Hiking,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100428,omni_consistent,Cycling,Hiking,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100429,loyal_drifter,Water Sports,Running,High propensity; next-best-product in ANCHOR category (Water Sports) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100430,omni_consistent,Camping,Water Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100431,lapsed_vip,Water Sports,Running,"High-value win-back: historical anchor category (Water Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100432,omni_consistent,Running,Hiking,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100433,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100434,new_visitor,Camping,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100435,discount_hunter,Hiking,Running,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100436,window_shopper,Hiking,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100437,loyal_drifter,Running,Cycling,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Cycling) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100438,omni_consistent,Camping,Cycling,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100439,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100440,omni_consistent,Water Sports,Running,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100441,loyal_drifter,Hiking,Running,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Running) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100442,omni_consistent,Cycling,Water Sports,High propensity in anchor category (Cycling),Recommends same anchor category (Cycling),AGREE
+IND-100443,omni_consistent,Hiking,Water Sports,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100444,new_visitor,Hiking,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100445,discount_hunter,Hiking,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100446,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100447,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100448,loyal_drifter,Hiking,Water Sports,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100449,omni_consistent,Camping,Winter Sports,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100450,loyal_drifter,Hiking,Water Sports,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100451,new_visitor,Winter Sports,Water Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Water Sports),DIVERGE
+IND-100452,new_visitor,Hiking,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100453,new_visitor,Winter Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100454,omni_consistent,Hiking,Cycling,High propensity in anchor category (Hiking),Recommends same anchor category (Hiking),AGREE
+IND-100455,window_shopper,Cycling,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100456,discount_hunter,Hiking,Cycling,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100457,new_visitor,Hiking,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100458,loyal_drifter,Running,Winter Sports,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Winter Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100459,omni_consistent,Winter Sports,Camping,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100460,window_shopper,Camping,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100461,discount_hunter,Cycling,Water Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100462,new_visitor,Winter Sports,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100463,loyal_drifter,Winter Sports,Water Sports,High propensity; next-best-product in ANCHOR category (Winter Sports) — model is trained on purchase history,Recommends DRIFT category (Water Sports) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100464,lapsed_vip,Winter Sports,Running,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100465,new_visitor,Water Sports,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100466,omni_consistent,Winter Sports,Hiking,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100467,loyal_drifter,Hiking,Camping,High propensity; next-best-product in ANCHOR category (Hiking) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100468,omni_consistent,Running,Water Sports,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100469,loyal_drifter,Running,Camping,High propensity; next-best-product in ANCHOR category (Running) — model is trained on purchase history,Recommends DRIFT category (Camping) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100470,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100471,window_shopper,Water Sports,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100472,discount_hunter,Cycling,Winter Sports,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100473,window_shopper,Hiking,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100474,omni_consistent,Running,Cycling,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100475,new_visitor,Cycling,Winter Sports,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Winter Sports),DIVERGE
+IND-100476,lapsed_vip,Winter Sports,Water Sports,"High-value win-back: historical anchor category (Winter Sports), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100477,window_shopper,Camping,Water Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Water Sports) with cart-abandon triggers,DIVERGE
+IND-100478,discount_hunter,Running,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100479,new_visitor,Water Sports,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100480,window_shopper,Hiking,Winter Sports,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Winter Sports) with cart-abandon triggers,DIVERGE
+IND-100481,omni_consistent,Water Sports,Hiking,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100482,window_shopper,Hiking,Cycling,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Cycling) with cart-abandon triggers,DIVERGE
+IND-100483,loyal_drifter,Camping,Hiking,High propensity; next-best-product in ANCHOR category (Camping) — model is trained on purchase history,Recommends DRIFT category (Hiking) — real-time affinity from last 21 days of browsing,DIVERGE
+IND-100484,new_visitor,Water Sports,Running,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Running),DIVERGE
+IND-100485,omni_consistent,Running,Hiking,High propensity in anchor category (Running),Recommends same anchor category (Running),AGREE
+IND-100486,window_shopper,Cycling,Camping,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Camping) with cart-abandon triggers,DIVERGE
+IND-100487,lapsed_vip,Hiking,Winter Sports,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100488,discount_hunter,Running,Camping,"Moderate propensity driven by PromoLineShare~1.0 and promo email clicks; prediction keyed to discount depth, not category",Weak scattered affinity — trending or last-viewed category,DIVERGE
+IND-100489,window_shopper,Camping,Hiking,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Hiking) with cart-abandon triggers,DIVERGE
+IND-100490,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100491,omni_consistent,Water Sports,Running,High propensity in anchor category (Water Sports),Recommends same anchor category (Water Sports),AGREE
+IND-100492,new_visitor,Hiking,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
+IND-100493,omni_consistent,Winter Sports,Camping,High propensity in anchor category (Winter Sports),Recommends same anchor category (Winter Sports),AGREE
+IND-100494,omni_consistent,Camping,Running,High propensity in anchor category (Camping),Recommends same anchor category (Camping),AGREE
+IND-100495,new_visitor,Running,Hiking,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Hiking),DIVERGE
+IND-100496,window_shopper,Water Sports,Running,Low purchase propensity (zero order history) — likely excluded from BYOM-scored campaign audience,Strong recommendations in browsed category (Running) with cart-abandon triggers,DIVERGE
+IND-100497,new_visitor,Hiking,Cycling,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Cycling),DIVERGE
+IND-100498,lapsed_vip,Hiking,Water Sports,"High-value win-back: historical anchor category (Hiking), high LTV features dominate",No recent behavioral signal — falls back to popularity/trending items,DIVERGE
+IND-100499,new_visitor,Hiking,Camping,"Near base-rate score: no purchase features, short tenure (cold start)",Session-based affinity available immediately (Camping),DIVERGE
